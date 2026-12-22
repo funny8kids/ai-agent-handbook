@@ -3,6 +3,7 @@ tags: [application, safety]
 type: knowledge
 status: published
 updated: 2026-09-22
+review_by: 2027-06-20
 ---
 
 # 医疗、金融、法律 Agent

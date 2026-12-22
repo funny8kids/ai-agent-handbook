@@ -3,6 +3,7 @@ tags: [multi-agent, tooling]
 type: knowledge
 status: published
 updated: 2026-12-22
+review_by: 2027-03-22
 ---
 
 # A2A：Agent-to-Agent

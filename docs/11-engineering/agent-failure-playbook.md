@@ -3,6 +3,7 @@ tags: [engineering, safety, agents]
 type: knowledge
 status: published
 updated: 2026-09-25
+review_by: 2027-12-22
 ---
 
 # Agent 失败模式图鉴与调试手册

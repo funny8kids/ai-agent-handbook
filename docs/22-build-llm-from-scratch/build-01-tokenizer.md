@@ -3,6 +3,7 @@ tags: [llm, tokenizer, from-scratch, evaluation]
 type: knowledge
 status: published
 updated: 2026-09-28
+review_by: 2027-12-22
 ---
 
 # 字符分词：文本变成整数，再原样变回来

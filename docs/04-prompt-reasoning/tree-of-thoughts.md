@@ -3,6 +3,7 @@ tags: [prompt, advanced]
 type: knowledge
 status: published
 updated: 2026-09-23
+review_by: 2027-12-22
 ---
 
 # Tree of Thoughts

@@ -3,6 +3,7 @@ tags: [computer-use, browser-use, astra, claude]
 type: knowledge
 status: published
 updated: 2026-09-24
+review_by: 2027-03-22
 ---
 
 # Computer Use 2026

@@ -3,6 +3,7 @@ tags: [llm, training, from-scratch, evaluation, reproducibility]
 type: knowledge
 status: published
 updated: 2026-09-28
+review_by: 2027-12-22
 ---
 
 # 真训练：700 步、112.7 秒，和一条差点没过的线

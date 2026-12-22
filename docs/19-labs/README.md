@@ -3,6 +3,7 @@ tags: [lab, hands-on]
 type: index
 status: published
 updated: 2026-09-29
+review_by: 2027-12-22
 ---
 
 # 19 动手实验 · 本章导读

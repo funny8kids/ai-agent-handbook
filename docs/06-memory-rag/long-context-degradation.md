@@ -3,6 +3,7 @@ tags: [context, memory, advanced]
 type: knowledge
 status: published
 updated: 2026-09-25
+review_by: 2027-12-22
 ---
 
 # 长上下文退化与有效上下文窗口

@@ -3,6 +3,7 @@ tags: [safety, tooling, engineering]
 type: knowledge
 status: published
 updated: 2026-09-29
+review_by: 2027-06-20
 ---
 
 # 工具权限与沙箱

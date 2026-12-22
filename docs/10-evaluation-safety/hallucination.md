@@ -3,6 +3,7 @@ tags: [safety, evaluation]
 type: knowledge
 status: published
 updated: 2026-09-25
+review_by: 2027-12-22
 ---
 
 # 幻觉问题

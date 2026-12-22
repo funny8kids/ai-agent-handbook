@@ -3,6 +3,7 @@ tags: [embodied-ai, agent, tooling]
 type: knowledge
 status: published
 updated: 2026-12-22
+review_by: 2027-12-22
 ---
 
 # 把 Agent 接进机器人：技能库 + ROS 2 桥

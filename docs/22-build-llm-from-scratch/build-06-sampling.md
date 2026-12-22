@@ -3,6 +3,7 @@ tags: [llm, decoding, sampling, temperature, from-scratch]
 type: knowledge
 status: published
 updated: 2026-09-29
+review_by: 2027-12-22
 ---
 
 # 采样与出字：命中率 100% 的那一段，最不会说话

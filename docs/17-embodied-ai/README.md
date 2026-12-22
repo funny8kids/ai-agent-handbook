@@ -3,6 +3,7 @@ tags: [embodied-ai, agent, index]
 type: index
 status: published
 updated: 2026-09-29
+review_by: 2027-12-22
 ---
 
 # 17 具身智能 · 本章导读

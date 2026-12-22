@@ -3,6 +3,7 @@ tags: [llm, transformer, forward, from-scratch, evaluation]
 type: knowledge
 status: published
 updated: 2026-09-28
+review_by: 2027-12-22
 ---
 
 # 前向：把形状链一路走到 logits

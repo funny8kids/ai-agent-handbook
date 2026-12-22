@@ -3,6 +3,7 @@ tags: [agent, basics, engineering]
 type: knowledge
 status: published
 updated: 2026-09-29
+review_by: 2027-12-22
 ---
 
 # Agent 状态管理

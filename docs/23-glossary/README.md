@@ -3,6 +3,7 @@ tags: [basics, resource]
 type: index
 status: published
 updated: 2026-09-28
+review_by: 2027-12-22
 ---
 
 # 术语表

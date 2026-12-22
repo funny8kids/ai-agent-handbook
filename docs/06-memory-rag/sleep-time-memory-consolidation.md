@@ -3,6 +3,7 @@ tags: [memory, rag, advanced]
 type: knowledge
 status: published
 updated: 2026-09-29
+review_by: 2027-12-22
 ---
 
 # 记忆固化与睡眠时计算

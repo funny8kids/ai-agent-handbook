@@ -3,6 +3,7 @@ tags: [multi-agent]
 type: index
 status: published
 updated: 2026-09-23
+review_by: 2027-12-22
 ---
 
 # 08 多智能体 · 本章导读

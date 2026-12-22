@@ -7,7 +7,7 @@
 * [学习路线](00-index/learning-path.md)
 * [标签索引](00-index/tags.md)
 * [资源总表](00-index/resources-index.md)
-* [更新日志](00-index/changelog.md)
+* [内容时效与复核](00-index/freshness.md)
 
 ## 🌱 01 AI 基础
 * [01 AI 基础 · 本章导读](01-ai-basics/README.md)

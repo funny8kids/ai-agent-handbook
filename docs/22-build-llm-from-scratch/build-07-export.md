@@ -3,6 +3,7 @@ tags: [llm, serialization, checkpoint, deployment, quantization]
 type: knowledge
 status: published
 updated: 2026-09-28
+review_by: 2027-12-22
 ---
 
 # 导出与上线：48488 字节的权重，和它离真部署还差的五件事

@@ -3,6 +3,7 @@ tags: [interview, infrastructure, cost]
 type: knowledge
 status: published
 updated: 2026-09-29
+review_by: 2027-12-22
 ---
 
 # 推理与服务化真题

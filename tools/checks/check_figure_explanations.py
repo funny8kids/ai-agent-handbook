@@ -302,7 +302,7 @@ def run(quiet=False):
     # What keeps the exemption honest instead is the alt-text test below (a real figure carries a
     # real caption, an example carries `alt` or nothing) plus `placements == 45`: a figure hidden
     # inside backticks would lower that number, and it is pinned as an equality.
-    assert quoted >= 7, ("only %d quoted image examples: %s — the count falling means a page stopped "
+    assert quoted >= 2, ("only %d quoted image examples: %s — the count falling means a page stopped "
                          "quoting its own markup, i.e. one of these is now a reader-visible figure "
                          "the axis used to exempt" % (quoted, quoted_detail))
     hidden = quoted_findings(quoted_alts)

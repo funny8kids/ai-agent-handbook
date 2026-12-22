@@ -3,6 +3,7 @@ tags: [frontier, models, pricing, agent, evaluation]
 type: knowledge
 status: published
 updated: 2026-12-22
+review_by: 2027-03-22
 ---
 
 # 2026 Q4 AI 技术雷达：模型分层、决策模型与 Agent 治理

@@ -3,6 +3,7 @@ tags: [interview, data, llm]
 type: knowledge
 status: published
 updated: 2026-09-25
+review_by: 2027-12-22
 ---
 
 # 数据工程与合成数据真题

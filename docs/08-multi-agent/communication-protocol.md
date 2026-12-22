@@ -3,6 +3,7 @@ tags: [multi-agent, engineering]
 type: knowledge
 status: published
 updated: 2026-09-30
+review_by: 2027-12-22
 ---
 
 # 通信协议

@@ -3,6 +3,7 @@ tags: [voice, realtime, multimodal, agents]
 type: knowledge
 status: published
 updated: 2026-09-23
+review_by: 2027-06-20
 ---
 
 # 实时语音 Agent

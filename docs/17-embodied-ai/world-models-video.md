@@ -3,6 +3,7 @@ tags: [embodied-ai, llm, advanced]
 type: knowledge
 status: published
 updated: 2026-09-22
+review_by: 2027-12-22
 ---
 
 # 世界模型与视频预训练

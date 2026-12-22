@@ -3,6 +3,7 @@ tags: [rag, structured-data, application]
 type: knowledge
 status: published
 updated: 2026-09-25
+review_by: 2027-12-22
 ---
 
 # Text-to-SQL：让 Agent 查结构化数据

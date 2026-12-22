@@ -3,6 +3,7 @@ tags: [llm, from-scratch, training, index]
 type: index
 status: published
 updated: 2026-12-22
+review_by: 2027-12-22
 ---
 
 # 22 从零手写一个大模型 · 本章导读

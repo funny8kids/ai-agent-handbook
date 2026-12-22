@@ -3,6 +3,7 @@ tags: [reasoning, cost, advanced]
 type: knowledge
 status: published
 updated: 2026-09-22
+review_by: 2027-12-22
 ---
 
 # 推理预算与测试期计算

@@ -3,6 +3,7 @@ tags: [llm, backprop, gradient-check, from-scratch, evaluation]
 type: knowledge
 status: published
 updated: 2026-09-28
+review_by: 2027-12-22
 ---
 
 # 交叉熵与反向：手写梯度对撞数值梯度

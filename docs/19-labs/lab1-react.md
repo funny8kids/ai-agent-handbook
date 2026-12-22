@@ -3,6 +3,7 @@ tags: [lab, react, hands-on]
 type: lab
 status: published
 updated: 2026-09-29
+review_by: 2027-12-22
 ---
 
 # Lab 1：最小 ReAct 闭环

@@ -3,6 +3,7 @@ tags: [frontier, models, decision-models, system-one, agents, 2026]
 type: knowledge
 status: published
 updated: 2026-09-24
+review_by: 2027-03-22
 ---
 
 # System One 决策模型：不生成文字的 Jev

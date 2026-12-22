@@ -3,6 +3,7 @@ tags: [engineering]
 type: index
 status: published
 updated: 2026-09-23
+review_by: 2027-12-22
 ---
 
 # 11 工程化与可观测性 · 本章导读

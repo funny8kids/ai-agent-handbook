@@ -3,6 +3,7 @@ tags: [framework, multi-agent, resource]
 type: resource
 status: published
 updated: 2026-09-24
+review_by: 2027-06-20
 ---
 
 # CrewAI：项目档案与点评

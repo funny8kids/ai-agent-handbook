@@ -3,6 +3,7 @@ tags: [llm, training, from-scratch, evaluation, advanced]
 type: knowledge
 status: published
 updated: 2026-09-28
+review_by: 2027-12-22
 ---
 
 # 本章达标线：一页一页能验算的验收表

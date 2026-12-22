@@ -3,6 +3,7 @@ tags: [application, resource]
 type: resource
 status: published
 updated: 2026-09-24
+review_by: 2027-06-20
 ---
 
 # OpenHands

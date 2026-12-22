@@ -3,6 +3,7 @@ tags: [mcp, tooling, resource]
 type: resource
 status: published
 updated: 2026-09-29
+review_by: 2027-06-20
 ---
 
 # MCP Servers：收录理由与注意事项

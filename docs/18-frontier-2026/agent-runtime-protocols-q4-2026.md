@@ -3,6 +3,7 @@ tags: [protocols, mcp, a2a, runtime, frontier]
 type: knowledge
 status: published
 updated: 2026-12-22
+review_by: 2027-03-22
 ---
 
 # Agent 协议与运行时 2026 Q4：MCP 无状态化、A2A 1.0 与审批闸门

@@ -3,6 +3,7 @@ tags: [llm, basics, beginner]
 type: knowledge
 status: published
 updated: 2026-09-29
+review_by: 2027-12-22
 ---
 
 # LLM 是什么

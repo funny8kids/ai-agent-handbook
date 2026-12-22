@@ -3,6 +3,7 @@ tags: [embodied-ai, engineering, safety]
 type: knowledge
 status: published
 updated: 2026-09-29
+review_by: 2027-12-22
 ---
 
 # 硬件、实时与安全

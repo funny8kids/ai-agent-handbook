@@ -3,6 +3,7 @@ tags: [embodied-ai, llm, advanced]
 type: knowledge
 status: published
 updated: 2026-09-23
+review_by: 2027-12-22
 ---
 
 # VLA 模型架构：视觉—语言—动作怎么接起来

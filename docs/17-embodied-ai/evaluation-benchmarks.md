@@ -3,6 +3,7 @@ tags: [embodied-ai, evaluation]
 type: knowledge
 status: published
 updated: 2026-09-23
+review_by: 2027-12-22
 ---
 
 # 评估与基准：怎么证明机器人真的行

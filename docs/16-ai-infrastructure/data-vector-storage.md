@@ -3,6 +3,7 @@ tags: [infrastructure, rag, memory]
 type: knowledge
 status: published
 updated: 2026-09-29
+review_by: 2027-06-20
 ---
 
 # 数据与检索基础设施

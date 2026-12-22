@@ -3,6 +3,7 @@ tags: [safety, alignment, monitoring, 2026]
 type: knowledge
 status: published
 updated: 2026-09-23
+review_by: 2027-12-22
 ---
 
 # 2026 安全现实：事故、阈值与监控

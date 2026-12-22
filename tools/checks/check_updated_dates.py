@@ -63,7 +63,8 @@ REPO = os.path.normpath(os.path.join(HERE, "..", ".."))
 DOCS = os.path.join(REPO, "docs")
 
 DATE_RE = r"\d{4}-\d{2}-\d{2}"
-UPDATED_LINE = re.compile(r"^updated: (%s)$" % DATE_RE)
+# Metadata-only lines that do not change the page body for date-attestation purposes.
+UPDATED_LINE = re.compile(r"^(?:updated|review_by): (%s)$" % DATE_RE)
 KEY = re.compile(r"^updated: (%s)\s*$" % DATE_RE, re.M)
 # Pages that are not reader pages: GitBook's navigation source, and the internal asset inventory
 # that lives beside the images. Closed set on purpose -- see selftest's exemption control.

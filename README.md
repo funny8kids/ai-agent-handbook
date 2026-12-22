@@ -10,7 +10,7 @@
 <img alt="Pages" src="https://img.shields.io/badge/pages-222-8B5CF6?style=flat-square">
 <img alt="Chapters" src="https://img.shields.io/badge/chapters-21-6D28D9?style=flat-square">
 <img alt="Projects" src="https://img.shields.io/badge/indexed%20projects-323-4C1D95?style=flat-square">
-<img alt="Math" src="https://img.shields.io/badge/pages%20with%20math-130-A78BFA?style=flat-square">
+<img alt="Math" src="https://img.shields.io/badge/pages%20with%20math-129-A78BFA?style=flat-square">
 <img alt="Labs" src="https://img.shields.io/badge/offline%20labs-6-DB2777?style=flat-square">
 <img alt="Figures" src="https://img.shields.io/badge/figures-283-0D9488?style=flat-square">
 <img alt="Real UI screenshots" src="https://img.shields.io/badge/real%20UI%20shots-8-E11D48?style=flat-square">
@@ -253,10 +253,11 @@
 | 项目 | 当前读数 |
 |---|---|
 | 页面与章节 | 222 页 / 21 章；6 个离线实验；323 个项目索引 |
-| 公式 | 130 篇页面含 KaTeX 公式，共 1167 条；真渲染 0 失败 |
+| 公式 | 129 篇页面含 KaTeX 公式，共 1157 条；真渲染 0 失败 |
 | 配图 | 283 张页内配图（241 Mermaid + 34 自绘 SVG + 8 真实截图） |
 | 线上版式 | 首页与 Q4 新页浏览器实测无控制台错误、无失败请求、无横向溢出；线上公式 3/3 正常 |
 | 自动检查 | 新页面正文到达、加粗标记、图片、SVG 颜色、表格 3630 格、Mermaid 241 块与截图可读性均通过 |
+| 内容时效 | **内容有效期至 2027-03-22**（数据截点 2026-12-22；到期后 `check_freshness.py` 阻断） |
 
 > 2026 Q4 新增两篇专题：[AI 技术雷达](docs/18-frontier-2026/q4-2026-ai-radar.md) 与 [Agent 协议与运行时](docs/18-frontier-2026/agent-runtime-protocols-q4-2026.md)；数据截点 2026-12-22。
 

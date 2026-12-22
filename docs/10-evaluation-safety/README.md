@@ -3,6 +3,7 @@ tags: [evaluation, safety]
 type: index
 status: published
 updated: 2026-09-29
+review_by: 2027-12-22
 ---
 
 # 10 评估、安全与对齐 · 本章导读

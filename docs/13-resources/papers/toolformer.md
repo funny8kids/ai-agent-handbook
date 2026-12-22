@@ -3,6 +3,7 @@ tags: [tooling, paper]
 type: resource
 status: published
 updated: 2026-09-22
+review_by: 2027-06-20
 ---
 
 # Toolformer 论文

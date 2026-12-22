@@ -3,6 +3,7 @@ tags: [llm, advanced]
 type: knowledge
 status: published
 updated: 2026-09-29
+review_by: 2027-12-22
 ---
 
 # 预训练、微调与指令微调

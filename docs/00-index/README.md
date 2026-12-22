@@ -3,6 +3,7 @@ tags: [index, navigation]
 type: index
 status: published
 updated: 2026-12-22
+review_by: 2027-12-22
 ---
 
 # 总导航
@@ -55,7 +56,7 @@ updated: 2026-12-22
 
 - [资源总表](resources-index.md)
 - [标签索引](tags.md)
-- [更新日志](changelog.md)
+- [内容时效与复核](freshness.md)
 
 ## 读完能做到
 
@@ -70,4 +71,4 @@ updated: 2026-12-22
 
 - [ ] **系统学习**：按 [learning-path.md](learning-path.md) 分阶段推进，每阶段过自检再进下一阶段
 - [ ] **问题驱动**：手上卡住某个具体问题时，从 [tags.md](tags.md) 找关键词直达知识点页，不必按顺序读
-- [ ] **持续追踪**：定期看 [changelog.md](changelog.md) 知道最近改了什么，再去 [resources-index.md](resources-index.md) 扫新资源卡
+- [ ] **持续追踪**：先看 [内容时效与复核](freshness.md) 确认哪些页面已到复核期限，再去 [resources-index.md](resources-index.md) 扫新资源卡

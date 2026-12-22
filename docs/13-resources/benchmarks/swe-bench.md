@@ -3,6 +3,7 @@ tags: [evaluation, application, resource]
 type: resource
 status: published
 updated: 2026-09-29
+review_by: 2027-06-20
 ---
 
 # SWE-bench

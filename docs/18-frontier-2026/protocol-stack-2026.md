@@ -3,6 +3,7 @@ tags: [protocols, mcp, a2a, ag-ui, skills]
 type: knowledge
 status: published
 updated: 2026-12-22
+review_by: 2027-03-22
 ---
 
 # 2026 协议栈：MCP · A2A · AG-UI · Skills

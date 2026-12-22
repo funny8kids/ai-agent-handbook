@@ -3,6 +3,7 @@ tags: [interview, rag, beginner]
 type: knowledge
 status: published
 updated: 2026-09-25
+review_by: 2027-12-22
 ---
 
 # RAG 与检索真题

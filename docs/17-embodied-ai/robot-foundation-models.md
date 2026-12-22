@@ -3,6 +3,7 @@ tags: [embodied-ai, llm, advanced]
 type: knowledge
 status: published
 updated: 2026-09-29
+review_by: 2027-12-22
 ---
 
 # 机器人基础模型谱系

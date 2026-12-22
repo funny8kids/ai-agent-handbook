@@ -3,6 +3,7 @@ tags: [rag, basics]
 type: knowledge
 status: published
 updated: 2026-09-29
+review_by: 2027-12-22
 ---
 
 # RAG 基础
