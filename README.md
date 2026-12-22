@@ -2,10 +2,11 @@
 
 # AI Agent 手册 · AI Agent Handbook
 
-**从原理到生产**：LLM 与注意力 · Agent 循环 · 工具协议 · 记忆与 RAG · 规划 · 多智能体 · 评估与安全 · 工程化 · AI 基础设施 · 具身智能 · **2026 Q4 前沿**
+**从原理到生产 · 2026 Q4**
 
-**From theory to production**: LLMs & attention · agent loops · tool protocols · memory & RAG · planning · multi-agent · evaluation & safety · engineering · AI infrastructure · embodied AI · **2026 Q4 frontier**
+LLM 与注意力 · Agent 循环 · 工具协议 · 记忆与 RAG · 规划 · 多智能体 · 评估与安全 · 工程化 · AI 基础设施 · 具身智能
 
+<p>
 <a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/license-MIT-7C3AED?style=flat-square"></a>
 <a href="https://github.com/funny8kids/ai-agent-handbook/actions/workflows/freshness.yml"><img alt="Freshness CI" src="https://github.com/funny8kids/ai-agent-handbook/actions/workflows/freshness.yml/badge.svg"></a>
 <img alt="Pages" src="https://img.shields.io/badge/pages-222-8B5CF6?style=flat-square">
@@ -15,21 +16,34 @@
 <img alt="Labs" src="https://img.shields.io/badge/offline%20labs-6-DB2777?style=flat-square">
 <img alt="Figures" src="https://img.shields.io/badge/figures-283-0D9488?style=flat-square">
 <img alt="Real UI screenshots" src="https://img.shields.io/badge/real%20UI%20shots-8-E11D48?style=flat-square">
+</p>
 
-<br>
 <br>
 
 <img alt="AI Agent 学习手册封面" src="docs/.gitbook/assets/cover-handbook-q4-2026.svg" width="100%">
+
+<br>
+
+<a href="https://violetnotes.gitbook.io/violetnotes-docs/"><img alt="在线阅读 VioletNotes Docs" src="https://img.shields.io/badge/在线阅读-VioletNotes%20Docs-7C3AED?style=for-the-badge&logo=gitbook&logoColor=white"></a>
+<a href="docs/18-frontier-2026/q4-2026-ai-radar.md"><img alt="2026 Q4 前沿更新" src="https://img.shields.io/badge/2026%20Q4-前沿更新-DB2777?style=for-the-badge"></a>
+<a href="docs/00-index/freshness.md"><img alt="内容有效期至 2027-03-22" src="https://img.shields.io/badge/内容有效期至-2027--03--22-0D9488?style=for-the-badge"></a>
 
 </div>
 
 ---
 
-> **中文**：一本持续更新的开源 AI Agent 手册与资源库：222 页 / 21 章，含 2026 Q4 前沿（GPT-6.3 Astra、Claude Fable 5.2 / Opus 5.6、Gemini 4 系列、Gemini Decision 2、MCP 2026-07-28 无状态化、A2A 1.0）、6 个纯标准库、零 API Key、离线可跑的动手实验，以及一章**纯标准库从零手写 GPT**（分词 → 前向 → 反向 → 训练 → 出字，跑在自己电脑上）。每一页都要求「把话说实」——原理给出公式与推导、结论给出可点开的出处、案例给出真实源码路径，不做"听起来对"的泛泛之谈。
->
-> **English**: A continuously updated, open-source AI Agent handbook and resource library — 222 pages across 21 chapters, with a 2026 Q4 frontier update (GPT-6.3 Astra, Claude Fable 5.2 / Opus 5.6, Gemini 4 family, Gemini Decision 2, MCP 2026-07-28 stateless core, A2A 1.0), with 6 offline-runnable hands-on labs (pure stdlib, zero API key) and one chapter that builds a GPT from scratch in pure stdlib: tokenizer → forward → backward → training → generation, all on your own machine. Every page has to show its work: principles come with formulas and derivations, claims link to primary sources, and case studies point at real source paths.
+## 这本手册有什么不同
 
-在线阅读（GitBook 站点）· Read online on GitBook: **[VioletNotes Docs](https://violetnotes.gitbook.io/violetnotes-docs/)**
+| 特点 | 你会得到 |
+|---|---|
+| **说人话，也给推导** | 129 篇页面含 KaTeX 公式（共 1157 条）；核心结论都能回到机制、公式或一手来源，不靠“听起来对” |
+| **前沿跟得上** | 2026 Q4 专题覆盖 GPT-6.3 Astra、Claude Fable 5.2 / Opus 5.6、Gemini 4 系列、Decision 2、MCP 2026-07-28 无状态化、A2A 1.0；内容有效期至 **2027-03-22**，CI 到期自动报红 |
+| **动手能复现** | 6 个零 API Key、纯标准库离线实验，加一章从零手写 GPT；脚本都在仓库，输出有判据逐条复跑 |
+| **版式有层次** | 241 张 Mermaid + 34 张自绘 SVG + 8 张真实界面截图；统一章色、图注与高对比可读性检查 |
+
+> **中文**：一本持续更新的开源 AI Agent 手册与资源库：222 页 / 21 章，含 2026 Q4 前沿（GPT-6.3 Astra、Claude Fable 5.2 / Opus 5.6、Gemini 4 系列、Gemini Decision 2、MCP 2026-07-28 无状态化、A2A 1.0）、6 个纯标准库、零 API Key、离线可跑的动手实验，以及一章**纯标准库从零手写 GPT**（分词 → 前向 → 反向 → 训练 → 出字，跑在自己电脑上）。原理给出公式与推导、结论给出可点开的出处、案例给出真实源码路径。
+>
+> **English**: A continuously updated, open-source AI Agent handbook and resource library — 222 pages across 21 chapters, with a 2026 Q4 frontier update (GPT-6.3 Astra, Claude Fable 5.2 / Opus 5.6, Gemini 4 family, Gemini Decision 2, MCP 2026-07-28 stateless core, A2A 1.0), 6 offline-runnable hands-on labs (pure stdlib, zero API key) and a chapter that builds a GPT from scratch in pure stdlib: tokenizer → forward → backward → training → generation. Every page shows its work with derivations, primary sources and reproducible evidence.
 
 ---
 
