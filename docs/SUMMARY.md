@@ -222,6 +222,8 @@
 * [Computer Use 2026](18-frontier-2026/computer-use-2026.md)
 * [评估 2026：基准代际](18-frontier-2026/eval-2026.md)
 * [2026 协议栈：MCP · A2A · AG-UI · Skills](18-frontier-2026/protocol-stack-2026.md)
+* [2026 Q4 AI 技术雷达：模型分层、决策模型与 Agent 治理](18-frontier-2026/q4-2026-ai-radar.md)
+* [Agent 协议与运行时 2026 Q4：MCP 无状态化、A2A 1.0 与审批闸门](18-frontier-2026/agent-runtime-protocols-q4-2026.md)
 
 ## 🧪 19 动手实验
 * [19 动手实验 · 本章导读](19-labs/README.md)

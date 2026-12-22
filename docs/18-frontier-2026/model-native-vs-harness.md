@@ -2,7 +2,7 @@
 tags: [harness, architecture, taxonomy, agents]
 type: knowledge
 status: published
-updated: 2026-09-24
+updated: 2026-12-22
 ---
 
 # 模型原生 vs 自建 Harness
@@ -38,10 +38,10 @@ updated: 2026-09-24
 %%{init: {"theme":"base","themeVariables":{"primaryColor":"#F0EAFB","primaryBorderColor":"#6D28D9","primaryTextColor":"#1F2937","secondaryColor":"#DFD0F7","tertiaryColor":"#F9F6FD","lineColor":"#AF89EA","actorBkg":"#F3EEFC","actorBorder":"#6D28D9","actorTextColor":"#1F2937","signalColor":"#9969E4","noteBkgColor":"#E5D8F8","noteBorderColor":"#6D28D9","noteTextColor":"#1F2937","labelBoxBkgColor":"#F0EAFB","labelBoxBorderColor":"#6D28D9"}}}%%
 flowchart TD
   A[要建 Agent] --> B{循环是否产品差异化?}
-  B -->|否，要快| C[托管 harness<br/>Agents API / Agent SDK]
+  B -->|否，要快| C[托管 harness<br/>Agents API /<br/>Agent SDK]
   B -->|是| D{能否接受自运维?}
-  D -->|否| E[开源框架 + 托管沙箱]
-  D -->|是| F[自研/极简 harness<br/>对照 Pi / codex 源码]
+  D -->|否| E[开源框架 +<br/>托管沙箱]
+  D -->|是| F[自研/极简 harness<br/>对照 Pi /<br/>codex 源码]
   C --> G[投资: 工具与数据]
   E --> G
   F --> G

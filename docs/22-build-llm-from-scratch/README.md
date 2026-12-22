@@ -2,7 +2,7 @@
 tags: [llm, from-scratch, training, index]
 type: index
 status: published
-updated: 2026-09-28
+updated: 2026-12-22
 ---
 
 # 22 从零手写一个大模型 · 本章导读
@@ -68,7 +68,7 @@ flowchart TB
     A["1 字符分词"] --> B["2 前向"] --> C["3 参数与算力账"]
   end
   subgraph S2["第二段：再训练到能出字"]
-    direction LR
+    direction TB
     D["4 交叉熵与反向"] --> E["5 真训练"] --> F["6 采样与出字"] --> G["7 导出与上线"]
   end
   C --> D

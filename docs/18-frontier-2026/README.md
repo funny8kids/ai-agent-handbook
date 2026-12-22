@@ -2,20 +2,20 @@
 tags: [frontier, models, agents, 2026]
 type: index
 status: published
-updated: 2026-09-29
+updated: 2026-12-22
 ---
 
 # 18 2026 前沿 · 本章导读
 
 {% hint style="info" %}
-**一句话**：2026 年的竞争焦点已从「单模型分数」转向「模型 + 托管 harness + 沙箱 + 企业治理」——本章对齐 2026-09 的真实产品面。
+**一句话**：2026 年的竞争焦点已从「单模型分数」转向「模型 + 托管 harness + 沙箱 + 企业治理」；本章保留 2026-09 的模型地图，并用两篇 Q4 专题补齐 10–12 月的代际变化（GPT-6.3 Astra、Claude Fable 5.2 / Opus 5.6、Gemini 4 系列、MCP 2026-07-28、A2A 1.0）。
 {% endhint %}
 
 ## 为什么要单独开这一章
 
 01–17 章讲的是**原理与工程骨架**（循环、协议、记忆、评估、基础设施）。这些骨架稳定，但**模型名、产品名、基准代际**每季度都在换。把易变的前沿内容集中在本章，正文知识页只需链接过来，不必整本追改。
 
-写这一章起于 2026-09-12，下表随前沿补记（最近一次 2026-09-23）：
+写这一章起于 2026-09-12，下表随前沿补记（最近一次 2026-12-22）：
 
 | 时间 | 事件 | 对 Agent 工程的含义 |
 |---|---|---|
@@ -26,6 +26,14 @@ updated: 2026-09-29
 | 2026-09-10 | **OpenAI Agents API** 公测 | 托管 Codex harness：压缩、tool search、子 Agent |
 | 2026-09-10 | GPT-Live-1 API | 实时语音 Agent 运行时 |
 | 2026-09-15 | **TypeSafe AI 发布 Jev（System One 模型）** | 不生成文字、只输出带置信度的类型化决策；Agent 的高频判定节点从此不必再用贵模型抽检 |
+| 2026-10-13 | Gemini 4 Argon 全面开放 | 1M 上下文旗舰进入 API；长时程任务与工具链并行推进 |
+| 2026-11-09 | Claude Fable 5.2 / Mythos 5.2 | 同底模双防护档；价格降到 $8/$40，长任务成本继续下探 |
+| 2026-11-10 | Gemini 4 Carbon 正式开放 | 面向长时程、网安、科研与复杂知识工作；引入价 $2/$10 |
+| 2026-12-11 | **GPT-6.3 Astra** | 代码、视觉设计与音视频理解升级；persistent mode 可连续工作数小时 |
+| 2026-12-14 | DeepSeek V4.1 Flash 1214 | MIT 权重、1M 上下文、并行工具调用与后台 Computer Use |
+| 2026-12-15 | Gemini Decision 2 · Nemotron 3.5 Decision 8B | 「不生成文本、直接打分」的决策模型形成闭源 API 与开放权重两条路线 |
+| 2026-12-18 | Gemini Helium · OpenAI Agents SDK 0.28.0 | 高频与子 Agent 继续压价；SDK 内建可选 A2A 客户端与本地 MCP 逐 Agent 审批 |
+| 2026-12-21 | Claude Opus 5.6 / Sonnet 5.6 | 长时程编码与视觉空间升级；Sonnet 5.6 成为 claude.ai 免费档默认 |
 
 ## 本章地图
 
@@ -53,6 +61,8 @@ flowchart LR
 | [2026 协议栈](protocol-stack-2026.md) | 把 MCP / A2A / AG-UI / agents.md / Skills 放进同一张图 |
 | [Computer Use 2026](computer-use-2026.md) | 分清桌面操作型 Agent 的 partial / strict 口径与企业闸门 |
 | [评估 2026](eval-2026.md) | 用「读榜五问」拆解任何一条 2026 榜单数字 |
+| [2026 Q4 AI 技术雷达](q4-2026-ai-radar.md) | 说清 10–12 月模型分层、决策模型、价格锚点与四条工程判断 |
+| [Agent 协议与运行时 2026 Q4](agent-runtime-protocols-q4-2026.md) | 讲清 MCP 无状态化、A2A 1.0、审批与会话续期，以及超时后为何不能盲目重试 |
 
 ## 与旧章的关系
 
@@ -68,6 +78,10 @@ flowchart LR
 - [Claude Fable 5.1 and Mythos 5.1](https://www.anthropic.com/claude-fable-and-mythos-5-1)（Anthropic, 2026-09）
 - [Claude Agent SDK overview](https://code.claude.com/docs/en/agent-sdk/overview)
 - [Terminal-Bench 4.0](https://www.tbench.ai/)
+- [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/)（OpenAI，2026-12-11）
+- [Claude Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)（Anthropic，2026-12-21）
+- [The 2026-07-28 MCP Specification](https://blog.modelcontextprotocol.io/posts/2026-07-28/)（MCP，2026-07-28）
+- [OpenAI Agents SDK v0.28.0](https://github.com/openai/openai-agents-python/releases/tag/v0.28.0)（OpenAI，2026-12-18）
 
 ## 读完能做到
 
@@ -76,6 +90,8 @@ flowchart LR
 - [ ] 用「循环是否产品差异化」的决策流程，判断自己的场景该买托管 harness 还是自己写循环，并说出各自的代价
 - [ ] 分清 Agent SDK / CLI / Client SDK / Managed Agents 四种形态的边界，说明为什么 SDK ≠ 再包一层 Messages API
 - [ ] 把 MCP / A2A / AG-UI / agents.md 放进同一张协议栈图的四层，各说一句解决什么问题
+- [ ] 用「每成功任务成本」公式比较旗舰、日常与高频三档模型，并说明为什么单价不是成本
+- [ ] 面对一次超时调用，按「结果未知 → 查询状态 → 重检审批 → 重试或补偿」的顺序恢复，而不是直接重放
 
 ## 章末自测
 

@@ -2,10 +2,14 @@
 tags: [protocols, mcp, a2a, ag-ui, skills]
 type: knowledge
 status: published
-updated: 2026-09-22
+updated: 2026-12-22
 ---
 
 # 2026 协议栈：MCP · A2A · AG-UI · Skills
+
+{% hint style="warning" %}
+**Q4 补记**：MCP 规范 `2026-07-28` 已把协议核心改为**无状态**（取消协议级会话与初始化握手，增加可选 `server/discover` 与 `Mcp-Method` / `Mcp-Name` 路由头）；A2A 已到 1.0 / v1.0.1；OpenAI Agents SDK `0.28.0` 增加了可选类型化 A2A 客户端与本地 MCP 逐 Agent 审批。实现与迁移细节见 [Agent 协议与运行时 2026 Q4](agent-runtime-protocols-q4-2026.md)，模型与产品变化见 [2026 Q4 AI 技术雷达](q4-2026-ai-radar.md)。
+{% endhint %}
 
 {% hint style="info" %}
 **一句话**：工具接入看 MCP，Agent 互操作看 A2A，界面流式看 AG-UI，行为可复用看 agents.md / Skills——四层解决的问题不同，不要混为一谈。
@@ -129,4 +133,6 @@ flowchart TB
 - [A2A](../05-tool-protocol/a2a.md)
 - [Human-in-the-loop](../02-agent-basics/human-in-the-loop.md)
 - [Claude Agent SDK](claude-agent-sdk.md)
+- [Agent 协议与运行时 2026 Q4](agent-runtime-protocols-q4-2026.md)
+- [MCP：Model Context Protocol](../05-tool-protocol/mcp.md)
 

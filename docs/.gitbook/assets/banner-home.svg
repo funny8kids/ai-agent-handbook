@@ -1,134 +1,151 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 540" width="1280" height="540" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="22" role="img" aria-label="GitBook 首页横幅：左侧书名 AI Agent 学习手册、一句话定位与三个信息徽章，右侧是抽象的 Agent 环路——中心 LLM 枢纽被思考、行动、观察、校验四个节点环绕，配观测与记忆两个卫星标签，横向低密度构图">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 540" width="1280" height="540" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="22" role="img" aria-label="AI Agent 学习手册 2026 Q4 首页横幅：深蓝紫渐变背景，左侧为书名、222 页 21 章与三条特色徽章，右侧为围绕 LLM 推理枢纽的思考、行动、观察、校验环路，附工具沙箱与记忆检索两个卫星标签">
   <defs>
-    <linearGradient id="bgb" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#f8fafc"/>
-      <stop offset="60%" stop-color="#eff6ff"/>
-      <stop offset="100%" stop-color="#e0f2fe"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090F1D"/>
+      <stop offset="52%" stop-color="#15102F"/>
+      <stop offset="100%" stop-color="#0B1B2B"/>
     </linearGradient>
-    <radialGradient id="glowb" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
-      <stop offset="60%" stop-color="#bae6fd" stop-opacity="0.35"/>
-      <stop offset="100%" stop-color="#bae6fd" stop-opacity="0"/>
+    <radialGradient id="auroraA" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0"/>
     </radialGradient>
-    <pattern id="gridb" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M32 0H0V32" fill="none" stroke="#0284c7" stroke-opacity="0.06" stroke-width="1"/>
+    <radialGradient id="auroraB" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="auroraC" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#EC4899" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#EC4899" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M42 0H0V42" fill="none" stroke="#94A3B8" stroke-opacity="0.08" stroke-width="1"/>
+      <circle cx="0" cy="0" r="1.2" fill="#E2E8F0" fill-opacity="0.14"/>
     </pattern>
-    <linearGradient id="bTh" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#0369a1"/><stop offset="100%" stop-color="#075985"/>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="65%" stop-color="#E0E7FF"/>
+      <stop offset="100%" stop-color="#A5F3FC"/>
     </linearGradient>
-    <linearGradient id="bAc" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#b45309"/><stop offset="100%" stop-color="#92400e"/>
+    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="55%" stop-color="#A78BFA"/>
+      <stop offset="100%" stop-color="#F472B6"/>
     </linearGradient>
-    <linearGradient id="bOb" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#047857"/><stop offset="100%" stop-color="#065f46"/>
+    <linearGradient id="orb" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#DDD6FE"/>
     </linearGradient>
-    <linearGradient id="bCh" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#7c3aed"/><stop offset="100%" stop-color="#6d28d9"/>
+    <linearGradient id="nodeThink" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0EA5E9"/><stop offset="100%" stop-color="#0369A1"/>
     </linearGradient>
-    <linearGradient id="titlec" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#0f172a"/><stop offset="100%" stop-color="#1e3a8a"/>
+    <linearGradient id="nodeAct" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F59E0B"/><stop offset="100%" stop-color="#B45309"/>
     </linearGradient>
-    <filter id="shb" x="-30%" y="-30%" width="160%" height="160%">
-      <feDropShadow dx="0" dy="5" stdDeviation="8" flood-color="#0f172a" flood-opacity="0.15"/>
+    <linearGradient id="nodeObs" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#10B981"/><stop offset="100%" stop-color="#047857"/>
+    </linearGradient>
+    <linearGradient id="nodeCheck" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#A855F7"/><stop offset="100%" stop-color="#6D28D9"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#020617" flood-opacity="0.38"/>
     </filter>
-    <filter id="shbs" x="-30%" y="-30%" width="160%" height="160%">
-      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.10"/>
+    <filter id="smallShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#020617" flood-opacity="0.30"/>
     </filter>
-    <marker id="arrb" markerWidth="13" markerHeight="13" refX="8" refY="4" orient="auto">
-      <path d="M0,0 L9.5,4 L0,8 z" fill="#0284c7"/>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="8" refY="4" orient="auto">
+      <path d="M0,0 L9,4 L0,8 z" fill="#67E8F9"/>
     </marker>
   </defs>
 
-  <!-- ===== 背景 ===== -->
-  <rect width="1280" height="540" rx="20" fill="url(#bgb)"/>
-  <rect width="1280" height="540" rx="20" fill="url(#gridb)"/>
-  <ellipse cx="1010" cy="270" rx="300" ry="250" fill="url(#glowb)"/>
-  <rect x="0.5" y="0.5" width="1279" height="539" rx="20" fill="none" stroke="#cbd5e1"/>
+  <rect width="1280" height="540" rx="24" fill="url(#bg)"/>
+  <rect width="1280" height="540" rx="24" fill="url(#grid)"/>
+  <ellipse cx="1040" cy="250" rx="310" ry="250" fill="url(#auroraA)"/>
+  <ellipse cx="1180" cy="90" rx="220" ry="170" fill="url(#auroraB)"/>
+  <ellipse cx="760" cy="470" rx="240" ry="130" fill="url(#auroraC)"/>
+  <rect x="0.75" y="0.75" width="1278.5" height="538.5" rx="23.25" fill="none" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.5"/>
 
-  <!-- ===== 左侧：书名与定位 ===== -->
-  <g filter="url(#shbs)">
-    <rect x="64" y="44" width="266" height="40" rx="20" fill="#e0f2fe" stroke="#7dd3fc"/>
+  <!-- 左侧主文案 -->
+  <g filter="url(#smallShadow)">
+    <rect x="64" y="40" width="264" height="42" rx="21" fill="#22D3EE" fill-opacity="0.12" stroke="#67E8F9" stroke-opacity="0.55"/>
   </g>
-  <text x="197" y="71" text-anchor="middle" font-size="22" font-weight="700" fill="#075985">开源 · MIT 许可证</text>
-  <text x="352" y="70" font-size="22" letter-spacing="2" fill="#475569">AI AGENT HANDBOOK</text>
-
-  <text x="64" y="162" font-size="52" font-weight="800" fill="url(#titlec)">AI Agent 学习手册</text>
-  <path d="M72 186 C 190 178, 350 194, 470 184" fill="none" stroke="#0284c7" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
-
-  <text x="64" y="238" font-size="30" fill="#475569">从原理到生产 · 220 页 / 21 章</text>
-  <text x="64" y="278" font-size="26" fill="#475569">原理给推导 · 结论给出处 · 案例给源码</text>
-
-  <!-- 三个信息徽章 -->
-  <g filter="url(#shbs)">
-    <rect x="64" y="352" width="247" height="40" rx="20" fill="#ffffff" stroke="#bae6fd"/>
-    <rect x="327" y="352" width="246" height="40" rx="20" fill="#ffffff" stroke="#bae6fd"/>
-    <rect x="589" y="352" width="188" height="40" rx="20" fill="#ffffff" stroke="#bae6fd"/>
+  <circle cx="88" cy="61" r="5" fill="#22D3EE"/>
+  <text x="104" y="69" font-size="20" font-weight="700" fill="#A5F3FC">开源 · MIT 许可证</text>
+  <text x="352" y="68" font-size="20" letter-spacing="2.4" fill="#94A3B8">AI AGENT HANDBOOK</text>
+  <g filter="url(#smallShadow)">
+    <rect x="908" y="40" width="216" height="42" rx="21" fill="#FFFFFF" fill-opacity="0.08" stroke="#C4B5FD" stroke-opacity="0.55"/>
   </g>
-  <g font-size="22" fill="#334155">
-    <circle cx="88" cy="372" r="5" fill="#0284c7"/>
-    <text x="104" y="379">21 章 · 220 页全景</text>
-    <circle cx="351" cy="372" r="5" fill="#d97706"/>
-    <text x="367" y="379">323 个开源项目索引</text>
-    <circle cx="613" cy="372" r="5" fill="#7c3aed"/>
-    <text x="629" y="379">2026-09 前沿</text>
+  <circle cx="931" cy="61" r="4" fill="#F0ABFC"/>
+  <text x="946" y="69" font-size="20" font-weight="700" fill="#E9D5FF">2026 Q4 更新</text>
+
+  <text x="64" y="158" font-size="58" font-weight="800" fill="url(#title)" letter-spacing="0.5">AI Agent 学习手册</text>
+  <path d="M68 184 C 200 176, 390 192, 610 180" fill="none" stroke="url(#rule)" stroke-width="5" stroke-linecap="round" opacity="0.9"/>
+  <text x="64" y="238" font-size="29" font-weight="600" fill="#E2E8F0">从原理到生产 · 222 页 / 21 章</text>
+  <text x="64" y="279" font-size="23" fill="#A8B3C7">原理给推导 · 结论给出处 · 案例给源码</text>
+
+  <!-- 三枚信息徽章 -->
+  <g filter="url(#smallShadow)">
+    <rect x="64" y="322" width="238" height="44" rx="22" fill="#FFFFFF" fill-opacity="0.09" stroke="#67E8F9" stroke-opacity="0.32"/>
+    <rect x="318" y="322" width="256" height="44" rx="22" fill="#FFFFFF" fill-opacity="0.09" stroke="#FBBF24" stroke-opacity="0.38"/>
+    <rect x="590" y="322" width="188" height="44" rx="22" fill="#FFFFFF" fill-opacity="0.09" stroke="#C4B5FD" stroke-opacity="0.42"/>
   </g>
+  <circle cx="88" cy="344" r="5" fill="#22D3EE"/>
+  <text x="104" y="351" font-size="21" font-weight="600" fill="#E2E8F0">21 章 · 222 页全景</text>
+  <circle cx="342" cy="344" r="5" fill="#FBBF24"/>
+  <text x="358" y="351" font-size="21" font-weight="600" fill="#E2E8F0">323 个开源项目索引</text>
+  <circle cx="614" cy="344" r="5" fill="#C4B5FD"/>
+  <text x="630" y="351" font-size="21" font-weight="600" fill="#E2E8F0">2026 Q4 前沿</text>
 
-  <!-- 角色路线与通关标准 -->
-  <text x="64" y="436" font-size="22" fill="#475569">八条角色路线任选：入门 · 开发者 · 研究者 · 平台 · 具身 · 选型 · 实验 · 面试</text>
-  <text x="64" y="472" font-size="22" fill="#475569">读完的标准不是「看过」，而是「能复现、能上线」</text>
-
-  <!-- ===== 右侧：抽象 Agent 环路（中心 1010,290 / 轨道半径 160）===== -->
-  <circle cx="1010" cy="290" r="160" fill="none" stroke="#7dd3fc" stroke-width="1.6" stroke-dasharray="3 8"/>
-  <g stroke="#bae6fd" stroke-width="1.8" stroke-dasharray="5 5">
-    <path d="M1010 236 V167"/>
-    <path d="M1064 290 H1088"/>
-    <path d="M1010 344 V413"/>
-    <path d="M956 290 H932"/>
+  <!-- 右侧 Agent 环路 -->
+  <circle cx="1014" cy="266" r="158" fill="none" stroke="#67E8F9" stroke-opacity="0.35" stroke-width="1.6" stroke-dasharray="4 9"/>
+  <circle cx="1014" cy="266" r="116" fill="none" stroke="#C4B5FD" stroke-opacity="0.22" stroke-width="1.4"/>
+  <g fill="none" stroke="#67E8F9" stroke-opacity="0.82" stroke-width="3.2" stroke-linecap="round" marker-end="url(#arrow)">
+    <path d="M1101 142 A158 158 0 0 1 1138 180"/>
+    <path d="M1138 352 A158 158 0 0 1 1101 390"/>
+    <path d="M927 390 A158 158 0 0 1 890 352"/>
+    <path d="M890 180 A158 158 0 0 1 927 142"/>
   </g>
-
-  <!-- 顺时针弧线：思考 → 行动 → 观察 → 校验 → 思考 -->
-  <g fill="none" stroke="#0ea5e9" stroke-width="3.4" stroke-linecap="round" marker-end="url(#arrb)">
-    <path d="M1102 159 A160 160 0 0 1 1141 198"/>
-    <path d="M1141 382 A160 160 0 0 1 1102 421"/>
-    <path d="M918 421 A160 160 0 0 1 879 382"/>
-    <path d="M879 198 A160 160 0 0 1 918 159"/>
+  <g stroke="#A5F3FC" stroke-opacity="0.46" stroke-width="1.8" stroke-dasharray="4 5">
+    <path d="M1014 216 V158"/>
+    <path d="M1064 266 H1128"/>
+    <path d="M1014 316 V374"/>
+    <path d="M964 266 H900"/>
   </g>
 
-  <!-- 中心枢纽 -->
-  <circle cx="1010" cy="290" r="54" fill="#ffffff" stroke="#0284c7" stroke-width="2.6" filter="url(#shb)"/>
-  <text x="1010" y="286" text-anchor="middle" font-size="26" font-weight="700" fill="#0c4a6a">LLM</text>
-  <text x="1010" y="312" text-anchor="middle" font-size="22" fill="#475569">推理枢纽</text>
+  <circle cx="1014" cy="266" r="56" fill="url(#orb)" stroke="#A78BFA" stroke-width="3" filter="url(#shadow)"/>
+  <circle cx="1014" cy="266" r="47" fill="none" stroke="#7C3AED" stroke-opacity="0.28" stroke-width="1.4"/>
+  <text x="1014" y="263" text-anchor="middle" font-size="27" font-weight="800" fill="#1E1B4B">LLM</text>
+  <text x="1014" y="291" text-anchor="middle" font-size="20" font-weight="600" fill="#4C1D95">推理枢纽</text>
 
-  <!-- 四节点 -->
-  <g filter="url(#shb)">
-    <rect x="930" y="95" width="160" height="70" rx="14" fill="url(#bTh)"/>
-    <rect x="1090" y="255" width="160" height="70" rx="14" fill="url(#bAc)"/>
-    <rect x="930" y="415" width="160" height="70" rx="14" fill="url(#bOb)"/>
-    <rect x="770" y="255" width="160" height="70" rx="14" fill="url(#bCh)"/>
+  <g filter="url(#shadow)">
+    <rect x="932" y="78" width="164" height="68" rx="16" fill="url(#nodeThink)"/>
+    <rect x="1100" y="232" width="164" height="68" rx="16" fill="url(#nodeAct)"/>
+    <rect x="932" y="386" width="164" height="68" rx="16" fill="url(#nodeObs)"/>
+    <rect x="764" y="232" width="164" height="68" rx="16" fill="url(#nodeCheck)"/>
   </g>
   <g text-anchor="middle" font-weight="700">
-    <text x="1010" y="124" font-size="26" fill="#ffffff">思考</text>
-    <text x="1010" y="150" font-size="22" fill="#e0f2fe">还想缺什么</text>
-    <text x="1170" y="284" font-size="26" fill="#ffffff">行动</text>
-    <text x="1170" y="310" font-size="22" fill="#fff7ed">发起一次调用</text>
-    <text x="1010" y="444" font-size="26" fill="#ffffff">观察</text>
-    <text x="1010" y="470" font-size="22" fill="#d1fae5">拿回真实结果</text>
-    <text x="850" y="284" font-size="26" fill="#ffffff">校验</text>
-    <text x="850" y="310" font-size="22" fill="#ede9fe">不达标就再来</text>
+    <text x="1014" y="107" font-size="25" fill="#FFFFFF">思考</text>
+    <text x="1014" y="132" font-size="20" fill="#E0F2FE">还想缺什么</text>
+    <text x="1182" y="261" font-size="25" fill="#FFFFFF">行动</text>
+    <text x="1182" y="286" font-size="20" fill="#FEF3C7">发起一次调用</text>
+    <text x="1014" y="415" font-size="25" fill="#FFFFFF">观察</text>
+    <text x="1014" y="440" font-size="20" fill="#D1FAE5">拿回真实结果</text>
+    <text x="846" y="261" font-size="25" fill="#FFFFFF">校验</text>
+    <text x="846" y="286" font-size="20" fill="#EDE9FE">不达标就再来</text>
   </g>
 
-  <!-- 两个卫星小标签 -->
-  <g filter="url(#shbs)">
-    <rect x="1058" y="58" width="190" height="36" rx="18" fill="#ffffff" stroke="#fcd34d"/>
-    <rect x="1058" y="490" width="190" height="36" rx="18" fill="#ffffff" stroke="#6ee7b7"/>
+  <!-- 卫星标签 -->
+  <g filter="url(#smallShadow)">
+    <rect x="1128" y="44" width="142" height="34" rx="17" fill="#0F172A" fill-opacity="0.72" stroke="#FBBF24" stroke-opacity="0.55"/>
+    <rect x="1084" y="462" width="150" height="34" rx="17" fill="#0F172A" fill-opacity="0.72" stroke="#34D399" stroke-opacity="0.55"/>
   </g>
-  <g stroke-linecap="round">
-    <path d="M1076 76 h16 M1084 68 v16" stroke="#d97706" stroke-width="2.8"/>
-    <g stroke="#059669" stroke-width="2.2" fill="none">
-      <ellipse cx="1084" cy="503" rx="8" ry="3"/>
-      <path d="M1076 503 L1076 512 A8,3 0 0 0 1092 512 L1092 503"/>
-    </g>
-  </g>
-  <text x="1102" y="83" font-size="22" font-weight="600" fill="#92400e">工具 · 沙箱</text>
-  <text x="1102" y="515" font-size="22" font-weight="600" fill="#047857">记忆 · 检索</text>
+  <circle cx="1146" cy="61" r="4" fill="#FBBF24"/>
+  <text x="1158" y="68" font-size="20" font-weight="600" fill="#FDE68A">工具 · 沙箱</text>
+  <circle cx="1104" cy="479" r="4" fill="#34D399"/>
+  <text x="1116" y="486" font-size="20" font-weight="600" fill="#A7F3D0">记忆 · 检索</text>
+
+  <!-- 底部宣言 -->
+  <path d="M64 432 H1216" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
+  <text x="64" y="470" font-size="20" font-weight="600" fill="#E2E8F0">八条角色路线任选：入门 · 开发者 · 研究者 · 平台 · 具身 · 选型 · 实验 · 面试</text>
+  <text x="64" y="505" font-size="20" fill="#94A3B8">读完的标准不是「看过」，而是「能复现、能上线」</text>
 </svg>

@@ -2,7 +2,7 @@
 tags: [mcp, tooling]
 type: knowledge
 status: published
-updated: 2026-09-24
+updated: 2026-12-22
 ---
 
 # MCP：Model Context Protocol
@@ -14,12 +14,15 @@ updated: 2026-09-24
 ![MCP 架构：Host 内嵌 Client 一对一连接 Server，暴露 Tools/Resources/Prompts 三种原语](../.gitbook/assets/05-mcp-architecture.svg)
 
 *《图：上下两半是同一批应用与工具——上面连出 M×N 条定制集成，下面换成 MCP 后只剩 M+N 个标准接口》*
+
+**2026-07-28 更新提醒**：新版 MCP 规范把协议核心改为**无状态**——取消协议级会话与初始化握手，请求自描述，新增可选 `server/discover` 与 `Mcp-Method` / `Mcp-Name` HTTP 路由头。本页下方的 `initialize` 报文用于理解 2025-06-18 旧范式与基本原语；新 Server 的迁移与治理细节见 [Agent 协议与运行时 2026 Q4](../18-frontier-2026/agent-runtime-protocols-q4-2026.md)。
+
 ## 先看结论
 
 - 解决 N×M 问题：过去 M 个 Agent 对接 N 个工具要写 M×N 个集成；MCP 之后是 M+N
 - 架构：Host（Agent 应用）内嵌 Client，与独立进程的 Server 通信；传输支持 stdio（本地）与 Streamable HTTP（远程）
 - 三大原语：Tools（模型可调用）、Resources（上下文数据）、Prompts（预置提示模板）
-- 协议基于 JSON-RPC 2.0，连接建立时做**能力协商**
+- 协议基于 JSON-RPC 2.0；2025 旧版靠 `initialize` 握手协商，**`2026-07-28` 起改为无状态核心 + 请求自描述**，连接级会话不再是协议前提
 - 已成事实标准：Claude Code、DeepSeek Harness、Pi、Gemini CLI 等主流 harness 均已接入
 
 ## 核心机制
@@ -106,10 +109,11 @@ sequenceDiagram
     participant C as MCP Client
     participant S as weather Server
     C->>S: initialize（协议版本 + 能力）
-    S-->>C: capabilities.tools=true, resources=false
+    S-->>C: capabilities.tools=true
+    S-->>C: resources=false
     C->>S: tools/list
     S-->>C: get_weather{city: string, required}
-    C->>S: tools/call {name:"get_weather", arguments:{city:"Boston"}}
+    C->>S: tools/call get_weather(city="Boston")
     S-->>C: content[0].text = "Boston: 晴 31°C"
 ```
 

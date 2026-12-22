@@ -2,7 +2,7 @@
 tags: [multi-agent, tooling]
 type: knowledge
 status: published
-updated: 2026-09-22
+updated: 2026-12-22
 ---
 
 # A2A：Agent-to-Agent
@@ -10,6 +10,8 @@ updated: 2026-09-22
 {% hint style="info" %}
 **一句话**：A2A 是 Google 发起（2025 年 4 月，同年捐给 Linux 基金会治理）的开放协议，让不同厂商、不同框架的 Agent 互相发现、对话、委派任务——MCP 管「Agent 连工具」，A2A 管「Agent 连 Agent」。
 {% endhint %}
+
+**2026 Q4 更新提醒**：A2A 已发布 1.0（2026-03-12）与 v1.0.1（2026-05-28）；OpenAI Agents SDK `0.28.0`（2026-12-18）加入可选类型化 A2A 客户端。协议侧的新变化与「超时先查 Task、不要盲目重放」的恢复语义见 [Agent 协议与运行时 2026 Q4](../18-frontier-2026/agent-runtime-protocols-q4-2026.md)。
 
 ## 先看结论
 

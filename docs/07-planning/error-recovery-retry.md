@@ -2,7 +2,7 @@
 tags: [planning, engineering]
 type: knowledge
 status: published
-updated: 2026-09-25
+updated: 2026-12-22
 ---
 
 # 错误恢复与重试
@@ -124,10 +124,10 @@ flowchart TD
 %%{init: {"theme":"base","themeVariables":{"primaryColor":"#FAF3E6","primaryBorderColor":"#CA8A04","primaryTextColor":"#1F2937","secondaryColor":"#F3E5C8","tertiaryColor":"#FDFAF5","lineColor":"#E2BF75","actorBkg":"#FBF6EB","actorBorder":"#CA8A04","actorTextColor":"#1F2937","signalColor":"#DAAD4F","noteBkgColor":"#F5EAD2","noteBorderColor":"#CA8A04","noteTextColor":"#1F2937","labelBoxBkgColor":"#FAF3E6","labelBoxBorderColor":"#CA8A04"}}}%%
 flowchart TD
   A["tool.run(args)"] --> B{"抛什么异常？"}
-  B -- RateLimitError --> C["上界 = min(30.0, 0.5·2^(attempt-1))<br/>在 [0, 上界) 均匀取值后 sleep"]
+  B -- RateLimitError --> C["上界 = min(30.0,<br/>0.5·2^(attempt-1))<br/>在 [0, 上界)<br/>均匀取值后 sleep"]
   C --> D{"attempt < MAX_ATTEMPTS?"}
   D -- 是 --> A
-  D -- 否 --> E["FatalError: 重试次数耗尽<br/>降级或上报人工"]
+  D -- 否 --> E["FatalError:<br/>重试次数耗尽<br/>降级或上报人工"]
   B -- ValidationError --> F["fix_with_llm(e)<br/>本轮不 sleep"]
   B -- NonIdempotentError --> G["raise：立刻上抛<br/>副作用已发生"]
 ```

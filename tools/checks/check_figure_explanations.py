@@ -308,7 +308,7 @@ def run(quiet=False):
     hidden = quoted_findings(quoted_alts)
     findings += hidden
     assert tally.get("UNRESOLVED", 0) == 0, "unquoted image path resolves to no file"
-    assert placements == 45, "image placements moved to %d; the homepage figure count needs updating" % placements
+    assert placements == 47, "image placements moved to %d; the homepage figure count needs updating" % placements
     if not quiet:
         order = ["CAPTION", "GUIDED", "BARE", "VAPID", "VAPID-CAPTION", "THIN-CAPTION",
                  "IMAGE-CAPTION", "NO-EXPLANATION", "VAPID-IMAGE-CAPTION", "DECORATIVE", "QUOTED"]

@@ -7,41 +7,41 @@
 **From theory to production**: LLMs & attention · agent loops · tool protocols · memory & RAG · planning · multi-agent · evaluation & safety · engineering · AI infrastructure · embodied AI · 2026 frontier
 
 <a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/license-MIT-7C3AED?style=flat-square"></a>
-<img alt="Pages" src="https://img.shields.io/badge/pages-220-8B5CF6?style=flat-square">
+<img alt="Pages" src="https://img.shields.io/badge/pages-222-8B5CF6?style=flat-square">
 <img alt="Chapters" src="https://img.shields.io/badge/chapters-21-6D28D9?style=flat-square">
 <img alt="Projects" src="https://img.shields.io/badge/indexed%20projects-323-4C1D95?style=flat-square">
-<img alt="Math" src="https://img.shields.io/badge/pages%20with%20math-128-A78BFA?style=flat-square">
+<img alt="Math" src="https://img.shields.io/badge/pages%20with%20math-130-A78BFA?style=flat-square">
 <img alt="Labs" src="https://img.shields.io/badge/offline%20labs-6-DB2777?style=flat-square">
-<img alt="Figures" src="https://img.shields.io/badge/figures-281-0D9488?style=flat-square">
+<img alt="Figures" src="https://img.shields.io/badge/figures-283-0D9488?style=flat-square">
 <img alt="Real UI screenshots" src="https://img.shields.io/badge/real%20UI%20shots-8-E11D48?style=flat-square">
 
 <br>
 <br>
 
-<img alt="AI Agent 学习手册封面" src="docs/.gitbook/assets/cover-handbook.svg" width="100%">
+<img alt="AI Agent 学习手册封面" src="docs/.gitbook/assets/cover-handbook-q4-2026.svg" width="100%">
 
 </div>
 
 ---
 
-> **中文**：一本持续更新的开源 AI Agent 手册与资源库：220 页 / 21 章，含 6 个纯标准库、零 API Key、离线可跑的动手实验，以及一章**纯标准库从零手写 GPT**（分词 → 前向 → 反向 → 训练 → 出字，跑在自己电脑上）。每一页都要求「把话说实」——原理给出公式与推导、结论给出可点开的出处、案例给出真实源码路径，不做"听起来对"的泛泛之谈。
+> **中文**：一本持续更新的开源 AI Agent 手册与资源库：222 页 / 21 章，含 2026 Q4 前沿（GPT-6.3 Astra、Claude Fable 5.2 / Opus 5.6、Gemini 4 系列、Gemini Decision 2、MCP 2026-07-28 无状态化、A2A 1.0）、6 个纯标准库、零 API Key、离线可跑的动手实验，以及一章**纯标准库从零手写 GPT**（分词 → 前向 → 反向 → 训练 → 出字，跑在自己电脑上）。每一页都要求「把话说实」——原理给出公式与推导、结论给出可点开的出处、案例给出真实源码路径，不做"听起来对"的泛泛之谈。
 >
-> **English**: A continuously updated, open-source AI Agent handbook and resource library — 220 pages across 21 chapters, with 6 offline-runnable hands-on labs (pure stdlib, zero API key) and one chapter that builds a GPT from scratch in pure stdlib: tokenizer → forward → backward → training → generation, all on your own machine. Every page has to show its work: principles come with formulas and derivations, claims link to primary sources, and case studies point at real source paths.
+> **English**: A continuously updated, open-source AI Agent handbook and resource library — 222 pages across 21 chapters, with a 2026 Q4 frontier update (GPT-6.3 Astra, Claude Fable 5.2 / Opus 5.6, Gemini 4 family, Gemini Decision 2, MCP 2026-07-28 stateless core, A2A 1.0), with 6 offline-runnable hands-on labs (pure stdlib, zero API key) and one chapter that builds a GPT from scratch in pure stdlib: tokenizer → forward → backward → training → generation, all on your own machine. Every page has to show its work: principles come with formulas and derivations, claims link to primary sources, and case studies point at real source paths.
 
 在线阅读（GitBook 站点）· Read online on GitBook: **VioletNotes Docs**
 
 ---
 
-## 2026 前沿 · Frontier（2026-09）
+## 2026 Q4 前沿 · 最新更新（数据截点 2026-12-22）
 
-| 主题 | 页面 |
-|---|---|
-| GPT-6 Astra · Claude Fable 5.1 / Opus 5 | [前沿模型地图](docs/18-frontier-2026/frontier-models-2026.md) |
-| OpenAI Agents API（托管 Codex harness） | [Agents API](docs/18-frontier-2026/openai-agents-api.md) |
-| Claude Agent SDK | [Agent SDK](docs/18-frontier-2026/claude-agent-sdk.md) |
-| 模型原生 harness vs 自建循环 | [分类学](docs/18-frontier-2026/model-native-vs-harness.md) |
-| Terminal-Bench 4.0 · OSWorld 2.0 读法 | [评估 2026](docs/18-frontier-2026/eval-2026.md) |
-| 真实事故与 misalignment monitoring | [安全 2026](docs/10-evaluation-safety/safety-incidents-2026.md) |
+| 主题 | 你会得到 | 页面 |
+|---|---|---|
+| **2026 Q4 AI 技术雷达** | GPT-6.3 Astra / Claude Fable 5.2 / Opus 5.6 / Gemini 4 系列 / DeepSeek V4.1 Flash / Qwen4 的分层选型、官方价格与「每成功任务成本」公式 | [Q4 技术雷达](docs/18-frontier-2026/q4-2026-ai-radar.md) |
+| **Agent 协议与运行时 Q4** | MCP 2026-07-28 无状态核心、A2A 1.0 / v1.0.1、OpenAI Agents SDK 0.28.0 的 A2A 客户端与 MCP 审批、超时恢复语义 | [协议与运行时](docs/18-frontier-2026/agent-runtime-protocols-q4-2026.md) |
+| OpenAI Agents API（托管 Codex harness） | 压缩 / tool search / 子 Agent | [Agents API](docs/18-frontier-2026/openai-agents-api.md) |
+| Claude Agent SDK | 把 Claude Code 内核嵌进自己进程 | [Agent SDK](docs/18-frontier-2026/claude-agent-sdk.md) |
+| 2026-09 模型地图快照 | 保留 GPT-6 Astra 与 Claude Fable 5.1 的历史对比口径 | [模型地图（09 快照）](docs/18-frontier-2026/frontier-models-2026.md) |
+| 评估与安全 | Terminal-Bench 4.0 / OSWorld 2.0 读榜纪律、真实事故与监控 | [评估 2026](docs/18-frontier-2026/eval-2026.md) · [安全 2026](docs/10-evaluation-safety/safety-incidents-2026.md) |
 
 ---
 
@@ -54,7 +54,7 @@
 | 关注前沿与论文 · Researcher | 04 → 08 → 10 | 能读懂 ReAct 并复现核心循环 · reproduce the ReAct loop |
 | 要搭团队底座 · Platform / Infra | 03 → 11 → 16 | 能给出 TTFT/TPOT/缓存命中率/成本基线 · set cost & latency baselines |
 | 做机器人或想转具身 · Robotics | 02 → 04 → 17 → 16 | 能跑通「感知→技能→执行」闭环 · close a perceive→skill→act loop |
-| 追前沿与选型 · Frontier / Buyer | 02 → 18 → 10 → 12 | 能读懂 Astra / Agents API / Fable 5.1 对比并做 harness 选型 · pick a 2026 stack |
+| 追前沿与选型 · Frontier / Buyer | 02 → 18 → 10 → 12 | 能读懂 GPT-6.3 Astra / Fable 5.2 / Gemini 4 与 Decision 2，并换算每成功任务成本 · pick a 2026 Q4 stack |
 
 完整路线与自检标准 · Full paths & self-checks：**[学习路线 Learning path](docs/00-index/learning-path.md)**
 
@@ -254,4 +254,4 @@
 
 <sub>本页资源均指向一手来源；star 与许可为 2026-09 观测值，会随时间变化。· All resources link to primary sources; star counts and licenses were observed in 2026-09 and will change over time.</sub>
 
-<sub>前沿事实对齐 2026-09-12：GPT-6 Astra（09-09）、Agents API（09-10）、Claude Fable 5.1（09-01）。</sub>
+<sub>前沿事实对齐 2026-12-22：GPT-6.3 Astra（12-11）、Claude Fable 5.2（11-09）、Claude Opus 5.6 / Sonnet 5.6（12-21）、Gemini 4 Carbon（11-10）与 Helium（12-18）、MCP 2026-07-28、OpenAI Agents SDK 0.28.0（12-18）。</sub>

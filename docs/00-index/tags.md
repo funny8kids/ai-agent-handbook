@@ -2,7 +2,7 @@
 tags: [basics]
 type: index
 status: published
-updated: 2026-09-25
+updated: 2026-12-22
 ---
 
 # 标签索引
@@ -35,6 +35,11 @@ updated: 2026-09-25
 | `cost` | 成本与容量 | [推理经济学与部署形态](../16-ai-infrastructure/inference-economics-deployment.md) |
 | `application` | 应用案例 | [编程 Agent](../12-applications/coding-agent.md) |
 | `frontier` | 2026 前沿与代际追踪 | [前沿模型地图](../18-frontier-2026/frontier-models-2026.md) |
+| `models` | 前沿模型地图与代际对比 | [2026 Q4 AI 技术雷达](../18-frontier-2026/q4-2026-ai-radar.md) |
+| `pricing` | 模型定价、成本与选型口径 | [2026 Q4 AI 技术雷达](../18-frontier-2026/q4-2026-ai-radar.md) |
+| `protocols` | Agent 协议栈与互操作 | [Agent 协议与运行时 2026 Q4](../18-frontier-2026/agent-runtime-protocols-q4-2026.md) |
+| `a2a` | Agent-to-Agent 协议 | [A2A：Agent-to-Agent](../05-tool-protocol/a2a.md) |
+| `runtime` | Agent 运行时、恢复与治理 | [Agent 协议与运行时 2026 Q4](../18-frontier-2026/agent-runtime-protocols-q4-2026.md) |
 | `agents-api` | OpenAI Agents API / 托管 harness | [Agents API](../18-frontier-2026/openai-agents-api.md) |
 | `computer-use` | 桌面/浏览器代办 | [Computer Use 2026](../18-frontier-2026/computer-use-2026.md) |
 | `voice` | 实时语音 Agent | [语音 Agent](../12-applications/voice-agent.md) |

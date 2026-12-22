@@ -39,7 +39,7 @@
     <text x="120" y="208" text-anchor="middle" font-size="15" fill="#451a03">一次调用出计划</text>
 
     <rect x="224" y="136" width="528" height="98" rx="10" fill="none" stroke="#ca8a04" stroke-dasharray="5 4"/>
-    <text x="272" y="120" font-size="15" fill="#854d0e">一次性产出的 5 步计划（快照）</text>
+    <text x="360" y="120" font-size="15" fill="#854d0e">一次性产出的 5 步计划（快照）</text>
 
     <path d="M204 182 L 218 182" stroke="#b45309" stroke-width="2.2" fill="none" marker-end="url(#arrAmber)"/>
     <g filter="url(#sh)">

@@ -18,7 +18,7 @@
    "verdict": "OK"
   },
   "https://academic.oup.com/mind/article/LIX/236/433/986238": {
-   "checked": "2026-09-28",
+   "checked": "2026-12-22",
    "final": "https://academic.oup.com/mind/article/LIX/236/433/986238",
    "host": "academic.oup.com",
    "status": 403,
@@ -54,6 +54,14 @@
    "host": "alfworld.github.io",
    "status": 200,
    "title": "ALFWorld",
+   "verdict": "OK"
+  },
+  "https://api-docs.deepseek.com/updates": {
+   "checked": "2026-12-22",
+   "final": "https://api-docs.deepseek.com/updates/",
+   "host": "api-docs.deepseek.com",
+   "status": 200,
+   "title": "Change Log | DeepSeek API Docs",
    "verdict": "OK"
   },
   "https://arize.com/docs/phoenix/tracing/llm-traces": {
@@ -1216,6 +1224,62 @@
    "title": "BEHAVIOR - BEHAVIOR",
    "verdict": "OK"
   },
+  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/": {
+   "checked": "2026-12-22",
+   "final": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/",
+   "host": "blog.google",
+   "status": 200,
+   "title": "Gemini 4 Carbon is now available",
+   "verdict": "OK"
+  },
+  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/": {
+   "checked": "2026-12-22",
+   "final": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+   "host": "blog.google",
+   "status": 200,
+   "title": "Gemini Decision 2: A frontier decision model",
+   "verdict": "OK"
+  },
+  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/": {
+   "checked": "2026-12-22",
+   "final": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/",
+   "host": "blog.google",
+   "status": 200,
+   "title": "Gemini 4 Argon is now available for everyone",
+   "verdict": "OK"
+  },
+  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/": {
+   "checked": "2026-12-22",
+   "final": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
+   "host": "blog.google",
+   "status": 200,
+   "title": "Introducing Gemini 4 Hydrogen for Agentic Workflows",
+   "verdict": "OK"
+  },
+  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/": {
+   "checked": "2026-12-22",
+   "final": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+   "host": "blog.google",
+   "status": 200,
+   "title": "Introducing Gemini 4 Neon",
+   "verdict": "OK"
+  },
+  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/": {
+   "checked": "2026-12-22",
+   "final": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "host": "blog.google",
+   "status": 200,
+   "title": "Gemini Helium: fast AI for high-volume workloads",
+   "verdict": "OK"
+  },
+  "https://blog.modelcontextprotocol.io/posts/2026-07-28/": {
+   "checked": "2026-12-22",
+   "final": "https://blog.modelcontextprotocol.io/posts/2026-07-28/",
+   "host": "blog.modelcontextprotocol.io",
+   "status": 200,
+   "title": "The 2026-07-28 Specification | Model Context Protocol Blog",
+   "verdict": "OK"
+  },
   "https://builder.aws.com/content/3EumjoZascWd1oZiEgL8ORlv3qE/timeouts-retries-and-backoff-with-jitter": {
    "checked": "2026-09-24",
    "final": "https://builder.aws.com/content/3EumjoZascWd1oZiEgL8ORlv3qE/timeouts-retries-and-backoff-with-jitter",
@@ -1336,6 +1400,14 @@
    "title": "DeepSeek Harness 开发者预览版：一切皆插件",
    "verdict": "OK"
   },
+  "https://deploymentsafety.openai.com/gpt-6-3-astra": {
+   "checked": "2026-12-22",
+   "final": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+   "host": "deploymentsafety.openai.com",
+   "status": 200,
+   "title": "GPT-6.3 Astra System Card - OpenAI Deployment Safety Hub",
+   "verdict": "OK"
+  },
   "https://developers.llamaindex.ai/python/framework/": {
    "checked": "2026-09-24",
    "final": "https://developers.llamaindex.ai/python/framework/",
@@ -1393,7 +1465,7 @@
    "verdict": "OK"
   },
   "https://dl.acm.org/doi/10.1145/1571941.1572114": {
-   "checked": "2026-09-28",
+   "checked": "2026-12-22",
    "final": "https://dl.acm.org/doi/10.1145/1571941.1572114",
    "host": "dl.acm.org",
    "status": 403,
@@ -2391,6 +2463,14 @@
    "title": "GitHub - a2aproject/A2A: Agent2Agent (A2A) is an open protocol enabling communication and interopera",
    "verdict": "OK"
   },
+  "https://github.com/a2aproject/A2A/releases/tag/v1.0.1": {
+   "checked": "2026-12-22",
+   "final": "https://github.com/a2aproject/A2A/releases/tag/v1.0.1",
+   "host": "github.com",
+   "status": 200,
+   "title": "Release v1.0.1 · a2aproject/A2A · GitHub",
+   "verdict": "OK"
+  },
   "https://github.com/abshkbh/arrakis": {
    "checked": "2026-09-24",
    "final": "https://github.com/abshkbh/arrakis",
@@ -3264,11 +3344,12 @@
    "verdict": "OK"
   },
   "https://github.com/funny8kids/ai-agent-handbook/blob/main/nano/nano_backward.py": {
-   "checked": "2026-09-28",
+   "checked": "2026-12-22",
    "final": "https://github.com/funny8kids/ai-agent-handbook/blob/main/nano/nano_backward.py",
    "host": "github.com",
-   "status": 429,
-   "verdict": "BLOCKED"
+   "status": 200,
+   "title": "ai-agent-handbook/nano/nano_backward.py at main · funny8kids/ai-agent-handbook · GitHub",
+   "verdict": "OK"
   },
   "https://github.com/funny8kids/ai-agent-handbook/blob/main/nano/nano_budget.py": {
    "checked": "2026-09-28",
@@ -3295,11 +3376,12 @@
    "verdict": "OK"
   },
   "https://github.com/funny8kids/ai-agent-handbook/blob/main/nano/nano_sample.py": {
-   "checked": "2026-09-28",
+   "checked": "2026-12-22",
    "final": "https://github.com/funny8kids/ai-agent-handbook/blob/main/nano/nano_sample.py",
    "host": "github.com",
-   "status": 429,
-   "verdict": "BLOCKED"
+   "status": 200,
+   "title": "ai-agent-handbook/nano/nano_sample.py at main · funny8kids/ai-agent-handbook · GitHub",
+   "verdict": "OK"
   },
   "https://github.com/funny8kids/ai-agent-handbook/blob/main/nano/nano_train.py": {
    "checked": "2026-09-28",
@@ -4277,6 +4359,14 @@
    "title": "GitHub - openai/openai-agents-python: A lightweight, powerful framework for multi-agent workflows · ",
    "verdict": "OK"
   },
+  "https://github.com/openai/openai-agents-python/releases/tag/v0.28.0": {
+   "checked": "2026-12-22",
+   "final": "https://github.com/openai/openai-agents-python/releases/tag/v0.28.0",
+   "host": "github.com",
+   "status": 200,
+   "title": "Release v0.28.0 · openai/openai-agents-python · GitHub",
+   "verdict": "OK"
+  },
   "https://github.com/openai/swarm": {
    "checked": "2026-09-24",
    "final": "https://github.com/openai/swarm",
@@ -5149,6 +5239,14 @@
    "title": "BAAI/bge-m3 · Hugging Face",
    "verdict": "OK"
   },
+  "https://huggingface.co/Qwen/Qwen4-35B-A3B": {
+   "checked": "2026-12-22",
+   "final": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "host": "huggingface.co",
+   "status": 200,
+   "title": "Qwen/Qwen4-35B-A3B · Hugging Face",
+   "verdict": "OK"
+  },
   "https://huggingface.co/blog": {
    "checked": "2026-09-24",
    "final": "https://huggingface.co/blog",
@@ -5238,7 +5336,7 @@
    "verdict": "OK"
   },
   "https://huggingface.co/datasets/cerebras/SlimPajama-627B": {
-   "checked": "2026-09-28",
+   "checked": "2026-12-22",
    "final": "https://huggingface.co/datasets/cerebras/SlimPajama-627B",
    "host": "huggingface.co",
    "status": 401,
@@ -5284,6 +5382,14 @@
    "title": "openbmb/UltraChat · Datasets at Hugging Face",
    "verdict": "OK"
   },
+  "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214": {
+   "checked": "2026-12-22",
+   "final": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "host": "huggingface.co",
+   "status": 200,
+   "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214 · Hugging Face",
+   "verdict": "OK"
+  },
   "https://huggingface.co/learn/agents-course": {
    "checked": "2026-09-24",
    "final": "https://huggingface.co/learn/agents-course/unit0/introduction",
@@ -5298,6 +5404,14 @@
    "host": "huggingface.co",
    "status": 200,
    "title": "Image-Text-to-Text Models – Hugging Face",
+   "verdict": "OK"
+  },
+  "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16": {
+   "checked": "2026-12-22",
+   "final": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16",
+   "host": "huggingface.co",
+   "status": 200,
+   "title": "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16 · Hugging Face",
    "verdict": "OK"
   },
   "https://huggingface.co/papers/2311.12983": {
@@ -5322,6 +5436,14 @@
    "host": "huyenchip.com",
    "status": 200,
    "title": "Blog",
+   "verdict": "OK"
+  },
+  "https://interoperable-context.org/letter": {
+   "checked": "2026-12-22",
+   "final": "https://interoperable-context.org/letter",
+   "host": "interoperable-context.org",
+   "status": 200,
+   "title": "Interoperable Context",
    "verdict": "OK"
   },
   "https://jalammar.github.io/illustrated-transformer/": {
@@ -5461,7 +5583,7 @@
    "verdict": "OK"
   },
   "https://linux.do/": {
-   "checked": "2026-09-28",
+   "checked": "2026-12-22",
    "final": "https://linux.do/",
    "host": "linux.do",
    "status": 403,
@@ -5587,6 +5709,14 @@
    "title": "Transports - Model Context Protocol",
    "verdict": "OK"
   },
+  "https://modelcontextprotocol.io/specification/2026-07-28/changelog": {
+   "checked": "2026-12-22",
+   "final": "https://modelcontextprotocol.io/specification/2026-07-28/changelog",
+   "host": "modelcontextprotocol.io",
+   "status": 200,
+   "title": "Key Changes - Model Context Protocol",
+   "verdict": "OK"
+  },
   "https://moveit.picknik.ai/": {
    "checked": "2026-09-24",
    "final": "https://moveit.picknik.ai/",
@@ -5620,39 +5750,52 @@
    "verdict": "OK"
   },
   "https://openai.com/index/gpt-6-astra-next-generation-work/": {
-   "checked": "2026-09-28",
+   "checked": "2026-12-22",
    "final": "https://openai.com/index/gpt-6-astra-next-generation-work/",
    "host": "openai.com",
-   "status": 403,
-   "verdict": "BLOCKED"
+   "status": 200,
+   "title": "GPT-6 Astra: The next generation in intelligence for work | OpenAI",
+   "verdict": "OK"
   },
   "https://openai.com/index/gpt-6-astra/": {
-   "checked": "2026-09-28",
+   "checked": "2026-12-22",
    "final": "https://openai.com/index/gpt-6-astra/",
    "host": "openai.com",
-   "status": 403,
-   "verdict": "BLOCKED"
+   "status": 200,
+   "title": "GPT-6 Astra: A new generation of intelligence | OpenAI",
+   "verdict": "OK"
+  },
+  "https://openai.com/index/introducing-gpt-6-3-astra/": {
+   "checked": "2026-12-22",
+   "final": "https://openai.com/index/introducing-gpt-6-3-astra/",
+   "host": "openai.com",
+   "status": 200,
+   "title": "Introducing GPT‑6.3 Astra | OpenAI",
+   "verdict": "OK"
   },
   "https://openai.com/index/introducing-gpt-live-1-in-the-api/": {
-   "checked": "2026-09-28",
+   "checked": "2026-12-22",
    "final": "https://openai.com/index/introducing-gpt-live-1-in-the-api/",
    "host": "openai.com",
-   "status": 403,
-   "verdict": "BLOCKED"
+   "status": 200,
+   "title": "Build more natural voice experiences with GPT‑Live‑1 in the API | OpenAI",
+   "verdict": "OK"
   },
   "https://openai.com/index/introducing-the-agents-api/": {
-   "checked": "2026-09-28",
+   "checked": "2026-12-22",
    "final": "https://openai.com/index/introducing-the-agents-api/",
    "host": "openai.com",
-   "status": 403,
-   "verdict": "BLOCKED"
+   "status": 200,
+   "title": "Introducing the Agents API | OpenAI",
+   "verdict": "OK"
   },
   "https://openai.com/news/": {
-   "checked": "2026-09-28",
+   "checked": "2026-12-22",
    "final": "https://openai.com/news/",
    "host": "openai.com",
-   "status": 403,
-   "verdict": "BLOCKED"
+   "status": 200,
+   "title": "OpenAI News | OpenAI",
+   "verdict": "OK"
   },
   "https://openai.github.io/openai-agents-python/": {
    "checked": "2026-09-24",
@@ -5724,6 +5867,14 @@
    "host": "platform.claude.com",
    "status": 200,
    "title": "Prompt caching - Claude Platform Docs",
+   "verdict": "OK"
+  },
+  "https://platform.claude.com/docs/en/release-notes/overview": {
+   "checked": "2026-12-22",
+   "final": "https://platform.claude.com/docs/en/release-notes/overview",
+   "host": "platform.claude.com",
+   "status": 200,
+   "title": "Claude Platform release notes - Claude Platform Docs",
    "verdict": "OK"
   },
   "https://playwright.dev/": {
@@ -5903,7 +6054,7 @@
    "verdict": "OK"
   },
   "https://wiki.linuxfoundation.org/realtime/start": {
-   "checked": "2026-09-28",
+   "checked": "2026-12-22",
    "final": "https://wiki.linuxfoundation.org/realtime/start",
    "host": "wiki.linuxfoundation.org",
    "status": 403,
@@ -5915,6 +6066,22 @@
    "host": "www.anthropic.com",
    "status": 200,
    "title": "Introducing Claude Fable 5.1 and Claude Mythos 5.1 \\ Anthropic",
+   "verdict": "OK"
+  },
+  "https://www.anthropic.com/claude-fable-and-mythos-5-2": {
+   "checked": "2026-12-22",
+   "final": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+   "host": "www.anthropic.com",
+   "status": 200,
+   "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2 \\ Anthropic",
+   "verdict": "OK"
+  },
+  "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6": {
+   "checked": "2026-12-22",
+   "final": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "host": "www.anthropic.com",
+   "status": 200,
+   "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 \\ Anthropic",
    "verdict": "OK"
   },
   "https://www.anthropic.com/engineering": {
@@ -6062,14 +6229,14 @@
    "verdict": "OK"
   },
   "https://www.iso.org/": {
-   "checked": "2026-09-28",
+   "checked": "2026-12-22",
    "final": "https://www.iso.org/",
    "host": "www.iso.org",
    "status": 403,
    "verdict": "BLOCKED"
   },
   "https://www.iso.org/standard/65457.html": {
-   "checked": "2026-09-28",
+   "checked": "2026-12-22",
    "final": "https://www.iso.org/standard/65457.html",
    "host": "www.iso.org",
    "status": 403,
@@ -6131,6 +6298,14 @@
    "title": "LangSmith: Agent &amp; LLM Observability Platform",
    "verdict": "OK"
   },
+  "https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation": {
+   "checked": "2026-12-22",
+   "final": "https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation",
+   "host": "www.linuxfoundation.org",
+   "status": 200,
+   "title": "",
+   "verdict": "OK"
+  },
   "https://www.linuxfoundation.org/press/linux-foundation-launches-the-agent2agent-protocol-project-to-enable-secure-intelligent-communication-between-ai-agents": {
    "checked": "2026-09-24",
    "final": "https://www.linuxfoundation.org/press/linux-foundation-launches-the-agent2agent-protocol-project-to-enable-secure-intelligent-communication-between-ai-agents",
@@ -6180,14 +6355,14 @@
    "verdict": "OK"
   },
   "https://www.reddit.com/r/LocalLLaMA/": {
-   "checked": "2026-09-28",
+   "checked": "2026-12-22",
    "final": "https://www.reddit.com/r/LocalLLaMA/",
    "host": "www.reddit.com",
    "status": 403,
    "verdict": "BLOCKED"
   },
   "https://www.ruanyifeng.com/blog/": {
-   "checked": "2026-09-28",
+   "checked": "2026-12-22",
    "final": "https://www.ruanyifeng.com/blog/",
    "host": "www.ruanyifeng.com",
    "status": 403,

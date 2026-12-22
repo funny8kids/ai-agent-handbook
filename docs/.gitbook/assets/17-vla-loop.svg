@@ -35,7 +35,7 @@
   <text x="414" y="76" fill="#92400e" font-weight="700">慢系统 · VLM 骨干</text>
   <text x="414" y="94" fill="#854d0e">读指令 + 看场景 →</text>
   <text x="414" y="112" fill="#854d0e">出子目标/隐条件</text>
-  <text x="414" y="130" fill="#b45309" font-weight="700">5–10 Hz · 几十 B–几 B 参数</text>
+  <text x="402" y="130" fill="#b45309" font-weight="700">5–10 Hz · 几十 B–几 B 参数</text>
   <rect x="400" y="56" width="224" height="88" rx="10" fill="none" stroke="#f59e0b" stroke-width="3" opacity="0.2">
     <animate attributeName="opacity" values="0.15;0.9;0.15" dur="1.05s" repeatCount="indefinite"/>
   </rect>
@@ -44,7 +44,7 @@
   <rect x="400" y="158" width="224" height="88" rx="10" fill="#dcfce7" stroke="#16a34a"/>
   <text x="414" y="180" fill="#14532d" font-weight="700">快系统 · 动作专家</text>
   <text x="414" y="204" fill="#15803d">flow / diffusion 头 → 动作块</text>
-  <text x="414" y="228" fill="#166534" font-weight="700">50–200 Hz · 几十 M–300M</text>
+  <text x="402" y="228" fill="#166534" font-weight="700">50–200 Hz · 几十 M–300M</text>
   <rect x="400" y="158" width="224" height="88" rx="10" fill="none" stroke="#22c55e" stroke-width="3" opacity="0.2">
     <animate attributeName="opacity" values="0.1;0.85;0.1;0.85;0.1" dur="0.36s" repeatCount="indefinite"/>
   </rect>

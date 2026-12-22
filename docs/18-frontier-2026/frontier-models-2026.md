@@ -2,10 +2,14 @@
 tags: [frontier, models, gpt-6, claude, evaluation]
 type: knowledge
 status: published
-updated: 2026-09-23
+updated: 2026-12-22
 ---
 
 # 2026 前沿模型地图
+
+{% hint style="warning" %}
+**时间边界**：本页是 **2026-09-23** 的模型地图快照，用来保留当时 GPT-6 Astra 与 Claude Fable 5.1 的对比口径。2026-10 至 12 月的新模型（GPT-6.3 Astra、Claude Fable 5.2 / Opus 5.6 / Sonnet 5.6、Gemini 4 系列、DeepSeek V4.1 Flash 1214、Gemini Decision 2）与最新价格，请看 [2026 Q4 AI 技术雷达](q4-2026-ai-radar.md)。
+{% endhint %}
 
 {% hint style="info" %}
 **一句话**：2026-09 的前沿不再是「谁 MMLU 高」，而是谁在 **computer use、长时程编码、科研工具链、企业治理** 上同时过关——代表是 GPT-6 Astra 与 Claude Fable 5.1。
@@ -112,6 +116,8 @@ $$
 
 ## 相关知识点
 
+- [2026 Q4 AI 技术雷达（最新模型与价格）](q4-2026-ai-radar.md)
+- [Agent 协议与运行时 2026 Q4](agent-runtime-protocols-q4-2026.md)
 - [OpenAI Agents API](openai-agents-api.md)
 - [Claude Agent SDK](claude-agent-sdk.md)
 - [模型原生 vs 自建 Harness](model-native-vs-harness.md)

@@ -2,7 +2,7 @@
 tags: [embodied-ai, agent, tooling]
 type: knowledge
 status: published
-updated: 2026-09-23
+updated: 2026-12-22
 ---
 
 # 把 Agent 接进机器人：技能库 + ROS 2 桥
@@ -94,7 +94,7 @@ sequenceDiagram
     participant A as Agent 层
     participant B as 桥接层
     participant C as 控制层
-    A->>B: grasp(obj_17) + 幂等键 + 25s
+    A->>B: grasp(obj_17)+幂等键+25s
     B->>C: ROS 2 Action Goal
     C-->>B: 受理 / 拒绝
     C-->>B: 执行反馈（进度）
