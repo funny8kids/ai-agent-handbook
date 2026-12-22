@@ -183,6 +183,16 @@ def main():
     index, ambiguous = wl.page_index(wl.llms_entries())
     assert not ambiguous, "ambiguous published titles: %s" % sorted(ambiguous)
     usage = cs.page_usage()
+    # README.md is the GitHub landing page, not a GitBook body page: an asset referenced only
+    # there (the Q4 cover) has no served GitBook copy to compare against. Keep it out of the
+    # work list with an explicit note instead of crashing the whole run on a legitimate asset.
+    root_readme = os.path.join(REPO, "README.md")
+    root_text = io.open(root_readme, encoding="utf-8").read() if os.path.isfile(root_readme) else ""
+    readme_only = [n for n in names if not (usage.get(n) or []) and n in root_text]
+    for n in readme_only:
+        print("  %-38s README-ONLY (root README, not a GitBook page) -- skipped" % n)
+    names = [n for n in names if n not in readme_only]
+    assert names, "every changed asset is README-only -- nothing GitBook serves to verify"
 
     bad, unreachable, reached = [], [], 0
     for name in names:

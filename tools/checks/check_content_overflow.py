@@ -330,7 +330,10 @@ def render_html(srcs, display=True):
     return out["items"]
 
 
-WRAP_RE = re.compile(r'<div class="([^"]*overflow-x-auto[^"]*)"><span class="katex-display"')
+# 2026-12: GitBook moved max-w-3xl one level above the scroller: the live shape is now
+# `<div class="gb-block max-w-3xl w-full"><div class="overflow-x-auto"><span class="katex-display">`.
+# Keep both shapes readable: group 1 is the outer block, group 2 the optional inner scroller.
+WRAP_RE = re.compile(r'<div class="([^"]*)">(?:<div class="([^"]*)">)?<span class="katex-display"')
 
 
 def live_math_wrappers(url):
@@ -346,7 +349,7 @@ def live_math_wrappers(url):
     wraps = WRAP_RE.findall(html)
     assert wraps, "no math wrapper in the served HTML of %s — the platform changed, " \
                   "recalibrate before trusting any width" % url
-    kinds = {tuple(sorted(set(w.split()))) for w in wraps}
+    kinds = {tuple(sorted(set((outer + " " + inner).split()))) for outer, inner in wraps}
     for kind in kinds:
         assert "overflow-x-auto" in kind, "wrapper lost its scroller: %s" % (kind,)
         assert "max-w-3xl" in kind, "wrapper is no longer capped at max-w-3xl: %s" % (kind,)

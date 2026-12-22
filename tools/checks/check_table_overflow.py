@@ -287,7 +287,8 @@ PROBE = """
     return {main: m ? Math.round(m.getBoundingClientRect().width) : null,
             vw: innerWidth, cells: rows.length, rows: rows, tables: tin,
             css: {links: ls.length, dead: dead.slice(0, 3)},
-            style: (cells[0] ? cells[0].getAttribute('style') || '' : '').slice(0, 120)};
+            style: (cells[0] ? cells[0].getAttribute('style') || '' : '').slice(0, 120),
+            minW: (cells[0] ? getComputedStyle(cells[0]).minWidth || '' : '').slice(0, 160)};
   }
   function control(tables) {
     // Injected only AFTER the real reading, because adding a cell re-lays out its whole row. It
@@ -620,8 +621,10 @@ def main():
                 # the page, reported rather than asserted so the rest of the sweep still answers.
                 problems.append("COLUMN %s measured <main>=%s at vw=%d, not the %dpx under test"
                                 % (rel, rep.get("main"), rep.get("vw"), COLUMN_LIVE))
-            assert "clamp(" in rep.get("style", ""), \
-                "%s: cells no longer carry the clamp() min-width the axis documents: %r" % (rel, rep.get("style"))
+            clamp_src = rep.get("minW", "") if "clamp(" in rep.get("minW", "") else rep.get("style", "")
+            assert "clamp(" in clamp_src, \
+                "%s: cells no longer carry the clamp() min-width the axis documents: minW=%r style=%r" % (
+                    rel, rep.get("minW"), rep.get("style"))
             broken = [r for r in rep["rows"] if max(r["spillR"], r["spillL"]) > SPILL_TOL]
             bust = [t for t in rep["tables"] if t["w"] > COLUMN_LIVE + SPILL_TOL]
             if kind == "problem":
