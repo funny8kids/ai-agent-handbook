@@ -103,10 +103,13 @@ EDGE_CANDIDATES = [r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.ex
 # the engine is now chosen by a sentinel probe, and Playwright's CLI-mode Chromium
 # (chrome-headless-shell) is a candidate: it answers --dump-dom / --screenshot /
 # --virtual-time-budget, which is the whole flag surface these axes use.
-SHELL_GLOBS = [os.path.join(root, "chromium_headless_shell-*", "*", "chrome-headless-shell.exe")
-               for root in [os.environ.get("PLAYWRIGHT_BROWSERS_PATH", ""),
-                            os.path.join(os.environ.get("LOCALAPPDATA", ""), "ms-playwright")]
-               if root]
+_PW_ROOTS = [os.environ.get("PLAYWRIGHT_BROWSERS_PATH", ""),
+             os.path.join(os.environ.get("LOCALAPPDATA", ""), "ms-playwright"),
+             os.path.join(os.environ.get("XDG_CACHE_HOME", "") or
+                          os.path.join(os.path.expanduser("~"), ".cache"), "ms-playwright")]
+SHELL_GLOBS = [os.path.join(root, "chromium_headless_shell-*", "*", name)
+               for root in _PW_ROOTS if root
+               for name in ("chrome-headless-shell.exe", "chrome-headless-shell")]
 SENTINEL = "@@ENGINE@@"
 
 
@@ -133,7 +136,13 @@ def engine_candidates():
 
 def headless_flags(exe):
     """The shell is headless by construction; a full Chrome/Edge binary needs the switch."""
-    return [] if "headless-shell" in os.path.basename(exe).lower() else ["--headless=new"]
+    flags = [] if "headless-shell" in os.path.basename(exe).lower() else ["--headless=new"]
+    # Linux containers usually disable unprivileged user namespaces, so the chromium sandbox
+    # cannot start; Playwright's Python launch already passes --no-sandbox, the CLI legs need
+    # the same flag or a working browser is reported as "nothing installed".
+    if sys.platform.startswith("linux"):
+        flags += ["--no-sandbox", "--disable-dev-shm-usage"]
+    return flags
 
 
 def engine_alive(exe, timeout=90):
