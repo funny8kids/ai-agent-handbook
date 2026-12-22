@@ -1,0 +1,87 @@
+name: Freshness CI
+
+on:
+  schedule:
+    # 每日 01:00 UTC = 北京时间 09:00
+    - cron: "0 1 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: freshness-ci
+  cancel-in-progress: false
+
+jobs:
+  freshness:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Self-test freshness gate
+        run: python3 tools/checks/check_freshness.py --selftest
+
+      - name: Check content freshness
+        id: check
+        shell: bash
+        run: |
+          set +e
+          python3 tools/checks/check_freshness.py | tee freshness-report.txt
+          code=${PIPESTATUS[0]}
+          {
+            echo "## 内容时效检查（Freshness CI）"
+            echo ""
+            echo "- 运行时间（UTC）：$(date -u +'%Y-%m-%d %H:%M:%S')"
+            if [ "$code" -eq 0 ]; then
+              echo "- 结果：通过"
+            else
+              echo "- 结果：失败（存在到期、缺失或无效的 review_by）"
+            fi
+            echo ""
+            echo '```text'
+            cat freshness-report.txt
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+          echo "exit_code=$code" >> "$GITHUB_OUTPUT"
+          exit "$code"
+
+      - name: Open reminder issue on failure
+        if: failure()
+        continue-on-error: true
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          TITLE="[自动提醒] 内容时效检查失败（请复核 review_by）"
+          existing=$(gh issue list --state open --limit 100 --json number,title \
+            --jq '.[] | select(.title == "'"$TITLE"'") | .number' | head -n 1)
+          if [ -n "$existing" ]; then
+            echo "已有打开的提醒 Issue #$existing，不重复创建。"
+            exit 0
+          fi
+          {
+            echo "定时运行的内容时效检查失败，需要复核并更新页面。"
+            echo ""
+            echo "- 工作流运行：$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+            echo "- 本地检查：\`python3 tools/checks/check_freshness.py\`"
+            echo "- 复核说明：$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/blob/main/docs/00-index/freshness.md"
+            echo ""
+            echo '```text'
+            if [ -f freshness-report.txt ]; then
+              cat freshness-report.txt
+            else
+              echo "前置步骤失败，没有生成 freshness-report.txt；请查看工作流日志。"
+            fi
+            echo '```'
+          } > issue-body.md
+          gh issue create --title "$TITLE" --body-file issue-body.md

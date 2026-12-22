@@ -7,6 +7,7 @@
 **From theory to production**: LLMs & attention · agent loops · tool protocols · memory & RAG · planning · multi-agent · evaluation & safety · engineering · AI infrastructure · embodied AI · **2026 Q4 frontier**
 
 <a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/license-MIT-7C3AED?style=flat-square"></a>
+<a href="https://github.com/funny8kids/ai-agent-handbook/actions/workflows/freshness.yml"><img alt="Freshness CI" src="https://github.com/funny8kids/ai-agent-handbook/actions/workflows/freshness.yml/badge.svg"></a>
 <img alt="Pages" src="https://img.shields.io/badge/pages-222-8B5CF6?style=flat-square">
 <img alt="Chapters" src="https://img.shields.io/badge/chapters-21-6D28D9?style=flat-square">
 <img alt="Projects" src="https://img.shields.io/badge/indexed%20projects-323-4C1D95?style=flat-square">
@@ -257,7 +258,7 @@
 | 配图 | 283 张页内配图（241 Mermaid + 34 自绘 SVG + 8 真实截图） |
 | 线上版式 | 首页与 Q4 新页浏览器实测无控制台错误、无失败请求、无横向溢出；线上公式 3/3 正常 |
 | 自动检查 | 新页面正文到达、加粗标记、图片、SVG 颜色、表格 3630 格、Mermaid 241 块与截图可读性均通过 |
-| 内容时效 | **内容有效期至 2027-03-22**（数据截点 2026-12-22；到期后 `check_freshness.py` 阻断） |
+| 内容时效 | **内容有效期至 2027-03-22**（数据截点 2026-12-22；GitHub Actions 每日自动运行 `check_freshness.py`，到期变红并自动建提醒 Issue） |
 
 > 2026 Q4 新增两篇专题：[AI 技术雷达](docs/18-frontier-2026/q4-2026-ai-radar.md) 与 [Agent 协议与运行时](docs/18-frontier-2026/agent-runtime-protocols-q4-2026.md)；数据截点 2026-12-22。
 

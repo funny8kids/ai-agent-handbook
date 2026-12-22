@@ -27,6 +27,13 @@ review_by: 2027-03-22
 3. 更新正文与 `updated:`，把该页 `review_by:` 顺延到复核日之后的新期限；然后重跑 `check_freshness.py`、结构轴与链接轴。
 4. `review_by` 不得小于或等于 `updated`，也不得超过所属层级的最长有效期；不能靠把日期一次性推远来绕过复核。
 
+## 自动检查 · CI
+
+- 工作流：`.github/workflows/freshness.yml`，支持 GitHub Actions 页面手动 `workflow_dispatch`。
+- 定时：每日 **01:00 UTC（北京时间 09:00）** 自动运行 `check_freshness.py --selftest` 与正式检查。
+- 失败处理：Actions 运行直接变红并发送 GitHub 失败通知，同时自动创建一个提醒 Issue；若已有打开的同名提醒 Issue，不重复创建。
+- 运行摘要会写入 Actions 的 Step Summary，包含页面层级统计、到期数量和 `EXPIRED` 页面列表。
+
 ## 为什么删掉更新日志
 
 旧更新日志原本按轮次记录每次改动，后来膨胀成数千行、近 30 MB 的平台渲染页，既拖慢页面又不直接回答读者最关心的问题：**这条信息现在还有效吗？** 删掉更新日志后，导航只保留「内容时效与复核」这一页；读者看每页的 `review_by` 与数据截点，维护者看 `check_freshness.py` 的到期闸门。
