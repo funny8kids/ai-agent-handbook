@@ -2,9 +2,9 @@
 
 # AI Agent 手册 · AI Agent Handbook
 
-**从原理到生产**：LLM 与注意力 · Agent 循环 · 工具协议 · 记忆与 RAG · 规划 · 多智能体 · 评估与安全 · 工程化 · AI 基础设施 · 具身智能 · 2026 前沿
+**从原理到生产**：LLM 与注意力 · Agent 循环 · 工具协议 · 记忆与 RAG · 规划 · 多智能体 · 评估与安全 · 工程化 · AI 基础设施 · 具身智能 · **2026 Q4 前沿**
 
-**From theory to production**: LLMs & attention · agent loops · tool protocols · memory & RAG · planning · multi-agent · evaluation & safety · engineering · AI infrastructure · embodied AI · 2026 frontier
+**From theory to production**: LLMs & attention · agent loops · tool protocols · memory & RAG · planning · multi-agent · evaluation & safety · engineering · AI infrastructure · embodied AI · **2026 Q4 frontier**
 
 <a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/license-MIT-7C3AED?style=flat-square"></a>
 <img alt="Pages" src="https://img.shields.io/badge/pages-222-8B5CF6?style=flat-square">
@@ -28,7 +28,7 @@
 >
 > **English**: A continuously updated, open-source AI Agent handbook and resource library — 222 pages across 21 chapters, with a 2026 Q4 frontier update (GPT-6.3 Astra, Claude Fable 5.2 / Opus 5.6, Gemini 4 family, Gemini Decision 2, MCP 2026-07-28 stateless core, A2A 1.0), with 6 offline-runnable hands-on labs (pure stdlib, zero API key) and one chapter that builds a GPT from scratch in pure stdlib: tokenizer → forward → backward → training → generation, all on your own machine. Every page has to show its work: principles come with formulas and derivations, claims link to primary sources, and case studies point at real source paths.
 
-在线阅读（GitBook 站点）· Read online on GitBook: **VioletNotes Docs**
+在线阅读（GitBook 站点）· Read online on GitBook: **[VioletNotes Docs](https://violetnotes.gitbook.io/violetnotes-docs/)**
 
 ---
 
@@ -245,6 +245,20 @@
 | [Lilian Weng](https://lilianweng.github.io/) | 「LLM Powered Autonomous Agents」是 Agent 综述经典 · the classic agent survey |
 | [Simon Willison](https://simonwillison.net/) | 提示注入与 LLM 安全的最佳追踪源 · the best tracker for prompt injection & safety |
 | [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA/) · [HF Discord](https://hf.co/join/discord) · [LangChain Forum](https://forum.langchain.com/) · [MCP Discussions](https://github.com/modelcontextprotocol/modelcontextprotocol/discussions) | 提问与讨论 · ask questions and discuss |
+
+---
+
+## 最新验证 · Verification（2026-12-22）
+
+| 项目 | 当前读数 |
+|---|---|
+| 页面与章节 | 222 页 / 21 章；6 个离线实验；323 个项目索引 |
+| 公式 | 130 篇页面含 KaTeX 公式，共 1167 条；真渲染 0 失败 |
+| 配图 | 283 张页内配图（241 Mermaid + 34 自绘 SVG + 8 真实截图） |
+| 线上版式 | 首页与 Q4 新页浏览器实测无控制台错误、无失败请求、无横向溢出；线上公式 3/3 正常 |
+| 自动检查 | 新页面正文到达、加粗标记、图片、SVG 颜色、表格 3630 格、Mermaid 241 块与截图可读性均通过 |
+
+> 2026 Q4 新增两篇专题：[AI 技术雷达](docs/18-frontier-2026/q4-2026-ai-radar.md) 与 [Agent 协议与运行时](docs/18-frontier-2026/agent-runtime-protocols-q4-2026.md)；数据截点 2026-12-22。
 
 ---
 
